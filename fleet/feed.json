@@ -1,0 +1,44 @@
+{
+ "format": 1,
+ "serial": 1,
+ "expires": "2027-01-12T01:14:05Z",
+ "product": "spectre-fleet",
+ "channel": "stable",
+ "generated_at": "2026-12-13T01:14:05Z",
+ "latest": "1.0.0",
+ "releases": [
+  {
+   "version": "1.0.0",
+   "name": "Constellation 1.0.0",
+   "test": false,
+   "commit": "ff70a707b3ba2cd06d1c58e8c97229b087f93c60",
+   "published_at": "2026-12-13T01:13:48Z",
+   "notes": "**Constellation 1.0.0**: the first public release. It carries Spectre 1.0.0 for its sims.\n\n## Installing\n\n- **New site:** unzip it and follow `INSTALL.md` in it.\n",
+   "zip": {
+    "name": "constellation-1.0.0.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/fleet-1.0.0/constellation-1.0.0.zip",
+    "sha256": "db5fb34b2f63cca22d7e37703b38c2d24f4378cd778ac283ef55f752454fcb39",
+    "bytes": 62350928,
+    "mirrors": [
+     "https://rodiniumrpg.com/downloads/fleet/constellation-1.0.0.zip"
+    ]
+   },
+   "notes_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.0.0-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.0.0-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/fleet/1.0.0/",
+   "compat": {
+    "fleet_link": [
+     1
+    ],
+    "comms_link": [
+     1
+    ],
+    "needs_spectre_package": ">=1.0.0"
+   },
+   "carried_spectre": {
+    "version": "1.0.0",
+    "sha256": "99c3e4526cfb75e6220575af285ae083ec59e58bafc07ab65de5a979ef5cf325"
+   }
+  }
+ ]
+}
