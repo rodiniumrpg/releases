@@ -1,24 +1,24 @@
 {
  "format": 1,
- "serial": 1,
- "expires": "2027-01-12T01:14:05Z",
+ "serial": 2,
+ "expires": "2027-01-12T09:02:38Z",
  "product": "spectre-fleet",
  "channel": "stable",
- "generated_at": "2026-12-13T01:14:05Z",
+ "generated_at": "2026-12-13T09:02:38Z",
  "latest": "1.0.0",
  "releases": [
   {
    "version": "1.0.0",
    "name": "Constellation 1.0.0",
    "test": false,
-   "commit": "ff70a707b3ba2cd06d1c58e8c97229b087f93c60",
-   "published_at": "2026-12-13T01:13:48Z",
+   "commit": "3c1b204cc74f8eb21340b06609feedb57461fbd2",
+   "published_at": "2026-12-13T09:01:49Z",
    "notes": "**Constellation 1.0.0**: the first public release. It carries Spectre 1.0.0 for its sims.\n\n## Installing\n\n- **New site:** unzip it and follow `INSTALL.md` in it.\n",
    "zip": {
     "name": "constellation-1.0.0.zip",
     "url": "https://github.com/rodiniumrpg/releases/releases/download/fleet-1.0.0/constellation-1.0.0.zip",
-    "sha256": "db5fb34b2f63cca22d7e37703b38c2d24f4378cd778ac283ef55f752454fcb39",
-    "bytes": 62350928,
+    "sha256": "98b5a6204f958044e190081bd70060633e3c14b09d8a6e83616222d1cd64f41e",
+    "bytes": 46959449,
     "mirrors": [
      "https://rodiniumrpg.com/downloads/fleet/constellation-1.0.0.zip"
     ]
@@ -37,7 +37,7 @@
    },
    "carried_spectre": {
     "version": "1.0.0",
-    "sha256": "99c3e4526cfb75e6220575af285ae083ec59e58bafc07ab65de5a979ef5cf325"
+    "sha256": "8f1fd9c6aa899670fd043a7c3361025c64d4b0d18b81e36ec72b295b2882db8a"
    }
   }
  ]
