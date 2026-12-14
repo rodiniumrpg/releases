@@ -1,12 +1,51 @@
 {
  "format": 1,
- "serial": 2,
- "expires": "2027-01-12T09:02:38Z",
+ "serial": 3,
+ "expires": "2027-01-13T18:47:30Z",
  "product": "spectre-fleet",
  "channel": "stable",
- "generated_at": "2026-12-13T09:02:38Z",
- "latest": "1.0.0",
+ "generated_at": "2026-12-14T18:47:30Z",
+ "latest": "1.0.1",
  "releases": [
+  {
+   "version": "1.0.1",
+   "name": "Constellation 1.0.1",
+   "test": false,
+   "commit": "654413b9ec3b5e18788941ab85b2c0cd36fe54ba",
+   "published_at": "2026-12-14T18:38:24Z",
+   "notes": "# Constellation 1.0.1\n\n## Updating from 1.0.0\n\nAs the owner, open **Panel > Upkeep > Updates** and choose **Check now**. Note the recovery address shown on the page before choosing **Update to 1.0.1**. The update service supplies the archive layout that Constellation 1.0.0 expects. The download for a fresh installation opens into a folder named `constellation/`.\n\nUpdates and undo leave hosted sims in place. This release carries Spectre 1.0.1 for new hosted sims. Installing Constellation does not automatically upgrade existing sims.\n\n## Installing a new site\n\n- The Hostinger instructions explain how to open Constellation at the domain's main address.\n- The installer shows the sender address on the owner step. If mail delivery is configured, choose **Finish and send a test email** to check your inbox. A delivery error leaves the installation complete. Check the mail settings before inviting staff.\n- The release sets standard file permissions. The command-line installer no longer displays the internal database label.\n\nThe site footer now links to Rodinium Technologies.\n",
+   "zip": {
+    "name": "constellation-1.0.1.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/fleet-1.0.1/constellation-1.0.1.zip",
+    "sha256": "0a2e3bfbe4a9c3b4e6960f866ae75d31cd8cc35f5d827bde4e0cc8b42d6a9fab",
+    "bytes": 46986124,
+    "mirrors": [
+     "https://rodiniumrpg.com/downloads/fleet/update/constellation-1.0.1.zip"
+    ]
+   },
+   "download": {
+    "name": "constellation-1.0.1.zip",
+    "url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.0.1.zip",
+    "sha256": "914f00e9f5b1034fea66baea7399a593bd2ca93e4b547c07e62a1db08132361e",
+    "bytes": 46901020
+   },
+   "notes_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.0.1-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.0.1-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/fleet/1.0.1/",
+   "compat": {
+    "fleet_link": [
+     1
+    ],
+    "comms_link": [
+     1
+    ],
+    "needs_spectre_package": ">=1.0.0"
+   },
+   "carried_spectre": {
+    "version": "1.0.1",
+    "sha256": "3a5849c871b9fe276cfc7f3f56396065bf829e5ecdfef5b1df2187ea1ba9e1c7"
+   }
+  },
   {
    "version": "1.0.0",
    "name": "Constellation 1.0.0",

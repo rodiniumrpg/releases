@@ -1,12 +1,41 @@
 {
  "format": 1,
- "serial": 2,
- "expires": "2027-01-12T08:43:02Z",
+ "serial": 3,
+ "expires": "2027-01-13T18:48:15Z",
  "product": "spectre",
  "channel": "stable",
- "generated_at": "2026-12-13T08:43:02Z",
- "latest": "1.0.0",
+ "generated_at": "2026-12-14T18:48:15Z",
+ "latest": "1.0.1",
  "releases": [
+  {
+   "version": "1.0.1",
+   "name": "Spectre 1.0.1",
+   "test": false,
+   "commit": "dea0aa38bfff4a66a3f36528c69765f7ef54616a",
+   "published_at": "2026-12-14T09:22:50Z",
+   "notes": "## Spectre 1.0.1\n\n### Added\n- Joint posts across sims. On the Dashboard, open **Joint post invitations** to let writers on other sims find your characters. When writing a draft in a local episode, enter the other sim's address, choose one character and save the draft to send an invitation. Autosave never sends it. The story stays private until the writer accepts. Only that post is shared. You can stop sharing it from the Dashboard.\n- When the lead sim completes a joint episode, it can see its unfinished shared posts and choose **Keep sharing** for late posts and drafts or **End sharing now**. If sharing ends, each sim keeps its copy and further edits stay local. Reaching the end date or finishing on a participating sim leaves sharing in place.\n\n### Changed\n- On phones, the Dashboard puts **My Drafts**, **Log Drafts** and **Awaiting You** near the top. The header gives the Write, Profile and Sign out buttons text labels.\n- Installing a Look adds it to Themes and publishes it so members can choose it straight away. To make it the site's theme, open Themes and press **Use this theme**.\n- Publish is on the right of the writing controls for posts and news.\n- The Rodinium Technologies link in the footer opens rodiniumrpg.com in a new tab.\n- Only the Commanding Officer can send, raise or withdraw an entry on the fleet ban list. Automatic submission has been removed. Bans, recommended bans and watch list entries wait for the CO to press **Send to fleet ban list**. Sending an IP ban still shares the IP address with the fleet and its linked sims.\n- To take private messages to another site, lock your backup with a passphrase. Unlocked downloads and the copy of the old site leave private messages out. Backups made for updates keep messages encrypted with the site's key so a rollback can restore them. Restoring an update backup with a different key leaves the messages out and explains why.\n\n### Fixed\n- Erasing a member's account now removes their entries from disabled personal lists made with the standard DevKit list template, including existing installations that still match the original. The extension stays disabled and other members keep their entries. Spectre checks the extension files, installation record and database structure first. Site owners should review customised lists and lists that fail those checks separately. The update does not revisit accounts erased before installation.\n- The installer's Email summary shows how the site actually sends mail, including when mail is only logged or never sent. The security check accepts a blank Reply-to address.\n- The installation guide explains how to use the domain's main address without adding `/spectre`, including which hidden files to move before opening the installer.\n\n## Installing\n\n- **Running Spectre already:** sign in as the head GM and open **Admin > Update**. Spectre checks the update's signature and every file, makes a full backup by itself, then installs it.\n- **Uploading the files by hand:** upload everything inside the zip's `spectre` folder (not the folder itself) except `.env`, `storage/` and `.htaccess` files you have changed, then open **Admin > Update** and press **Finish update**.\n- **New sim:** the zip unzips into a folder named `spectre`. Follow `INSTALL.pdf` (or `INSTALL.txt`) in it.\n\nSHA-256 of spectre-1.0.1.zip: `3a5849c871b9fe276cfc7f3f56396065bf829e5ecdfef5b1df2187ea1ba9e1c7`\n",
+   "zip": {
+    "name": "spectre-1.0.1.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.0.1/spectre-1.0.1.zip",
+    "sha256": "3a5849c871b9fe276cfc7f3f56396065bf829e5ecdfef5b1df2187ea1ba9e1c7",
+    "bytes": 33191282,
+    "mirrors": [
+     "https://rodiniumrpg.com/downloads/spectre/spectre-1.0.1.zip"
+    ]
+   },
+   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.0.1-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.0.1-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.0.1/",
+   "compat": {
+    "comms_link": [
+     1
+    ],
+    "fleet_link": [
+     1
+    ],
+    "extension_api": 1
+   }
+  },
   {
    "version": "1.0.0",
    "name": "Spectre 1.0.0",
