@@ -1,12 +1,51 @@
 {
  "format": 1,
- "serial": 3,
- "expires": "2027-01-13T18:47:30Z",
+ "serial": 4,
+ "expires": "2027-01-13T22:24:48Z",
  "product": "spectre-fleet",
  "channel": "stable",
- "generated_at": "2026-12-14T18:47:30Z",
- "latest": "1.0.1",
+ "generated_at": "2026-12-14T22:24:48Z",
+ "latest": "1.1.0",
  "releases": [
+  {
+   "version": "1.1.0",
+   "name": "Constellation 1.1.0",
+   "test": false,
+   "commit": "2721eae11519ea7896a592592d44b5af12c09e8a",
+   "published_at": "2026-12-14T22:17:09Z",
+   "notes": "# Constellation 1.1.0\n\n## Finding your way\n\n- The new overview puts quick actions, waiting requests and recent activity together. Expand a heading in the staff sidebar to see its pages.\n- In Fleet settings, select a section to edit it. Switching sections preserves your unsaved entries. Save settings before leaving.\n- When a roster has several task forces, use the links above the list to jump to a group.\n- Open **Fleet site** or **Staff tools** on narrow screens. The staff menu opens the current section and keeps the links available to your role.\n- From the dashboard, **Review request** and **Review application** take you to the matching entry. On longer fleet home pages, **On this page** links to individual sections.\n- In Roster, open **Add game or group** to choose a setup path. Use the arrow buttons or drag to arrange the roster. Review the draft before publishing.\n\n## Changing the look\n\n- In Appearance, choose a layout to see its palettes and fonts. **Compare layouts** brings back the full set of previews. Switching layouts preserves your choices until you leave the page.\n- In the theme editor, use **Edit** and **Preview** when space is limited. Contrast warnings link to the colour that needs attention. **Save draft** keeps changes private. Publishing and resetting are under **More actions**.\n- The Modern starter preview fits narrow screens again.\n",
+   "zip": {
+    "name": "constellation-1.1.0.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/fleet-1.1.0/constellation-1.1.0.zip",
+    "sha256": "5412f626658ab9258529c1747b44c3049064b82dd978f5b826ed8333098c7152",
+    "bytes": 47008997,
+    "mirrors": [
+     "https://rodiniumrpg.com/downloads/fleet/update/constellation-1.1.0.zip"
+    ]
+   },
+   "download": {
+    "name": "constellation-1.1.0.zip",
+    "url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.0.zip",
+    "sha256": "07767e02b03121184fcbe593bd60eed346b64e7c4146eee1db7adfa8f02ab65d",
+    "bytes": 46923809
+   },
+   "notes_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.0-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.0-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/fleet/1.1.0/",
+   "compat": {
+    "fleet_link": [
+     1
+    ],
+    "comms_link": [
+     1
+    ],
+    "needs_spectre_package": ">=1.0.0"
+   },
+   "carried_spectre": {
+    "version": "1.1.0",
+    "sha256": "b75209cc2427da00c77ed2ce38d50546db1c143f98507220ada667e2057540ec"
+   }
+  },
   {
    "version": "1.0.1",
    "name": "Constellation 1.0.1",
