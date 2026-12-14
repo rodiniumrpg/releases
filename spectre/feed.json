@@ -1,12 +1,41 @@
 {
  "format": 1,
- "serial": 3,
- "expires": "2027-01-13T18:48:15Z",
+ "serial": 4,
+ "expires": "2027-01-13T22:24:21Z",
  "product": "spectre",
  "channel": "stable",
- "generated_at": "2026-12-14T18:48:15Z",
- "latest": "1.0.1",
+ "generated_at": "2026-12-14T22:24:21Z",
+ "latest": "1.1.0",
  "releases": [
+  {
+   "version": "1.1.0",
+   "name": "Spectre 1.1.0",
+   "test": false,
+   "commit": "726865ddf9304400ecd287cb409f80e2cb5e8f1e",
+   "published_at": "2026-12-14T21:30:40Z",
+   "notes": "### Changed\n- Writers on other sims can find eligible character names when inviting someone to a joint post. This now includes characters you previously hid. Spectre 1.0.1 kept no separate record of choosing to hide them. The visibility switch has been removed.\n- You get a notification for a new joint post invitation. Open **Posts Awaiting Your Tag** on the Dashboard to choose a local episode and accept, or decline. The draft stays private until you accept.\n\n### Added\n- Under **Make your own > New extension**, choose **Combine templates** to start an extension with a front page block, dashboard card, Story page, settings, a personal list or a daily task. Select any combination. The new extension starts switched off.\n\n### Fixed\n- When writing a post on a phone, the cursor stays visible above the save controls. If you use the Rich Text Editor extension, update it separately to 1.0.1 for this fix.\n- Long position titles on crew cards wrap under the first word and keep the department dot beside the first line.\n\n## Installing\n\n- **Running Spectre already:** sign in as the head GM and open **Admin > Update**. Spectre checks the update's signature and every file, makes a full backup by itself, then installs it.\n- **Uploading the files by hand:** upload everything inside the zip's `spectre` folder (not the folder itself) except `.env`, `storage/` and `.htaccess` files you have changed, then open **Admin > Update** and press **Finish update**.\n- **New sim:** the zip unzips into a folder named `spectre`. Follow `INSTALL.pdf` (or `INSTALL.txt`) in it.\n\nSHA-256 of spectre-1.1.0.zip: `b75209cc2427da00c77ed2ce38d50546db1c143f98507220ada667e2057540ec`\n",
+   "zip": {
+    "name": "spectre-1.1.0.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.0/spectre-1.1.0.zip",
+    "sha256": "b75209cc2427da00c77ed2ce38d50546db1c143f98507220ada667e2057540ec",
+    "bytes": 33197475,
+    "mirrors": [
+     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.0.zip"
+    ]
+   },
+   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.0-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.0-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.0/",
+   "compat": {
+    "comms_link": [
+     1
+    ],
+    "fleet_link": [
+     1
+    ],
+    "extension_api": 1
+   }
+  },
   {
    "version": "1.0.1",
    "name": "Spectre 1.0.1",
