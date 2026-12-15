@@ -1,12 +1,51 @@
 {
  "format": 1,
- "serial": 5,
- "expires": "2027-01-13T23:33:29Z",
+ "serial": 6,
+ "expires": "2027-01-14T02:18:49Z",
  "product": "spectre-fleet",
  "channel": "stable",
- "generated_at": "2026-12-14T23:33:29Z",
- "latest": "1.0.1",
+ "generated_at": "2026-12-15T02:18:49Z",
+ "latest": "1.1.1",
  "releases": [
+  {
+   "version": "1.1.1",
+   "name": "Constellation 1.1.1",
+   "test": false,
+   "commit": "a6ad18d7081022c410a011ac5f84190f4614a2c5",
+   "published_at": "2026-12-15T01:51:47Z",
+   "notes": "# Constellation 1.1.1\n\n## Update from a downloaded ZIP\n\nThe site owner can now open **Panel \u203a Upkeep \u203a Updates** and choose **Upload a Constellation ZIP**. Use this option for a later release when the site cannot reach the download service. Keep the full ZIP intact. Constellation checks the signed release and the bundled Spectre package before backing up the site. The usual recovery and undo options still apply.\n\nSites running earlier versions can use **Check now** to install 1.1.1. The upload form appears after that update. Updating Constellation leaves existing sims on their own versions.\n",
+   "zip": {
+    "name": "constellation-1.1.1.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/fleet-1.1.1/constellation-1.1.1.zip",
+    "sha256": "d93f99ac2fd2a91624d405a160b5b2a43e9acdae4d2abfc5a83fc3ad222083dd",
+    "bytes": 47026506,
+    "mirrors": [
+     "https://rodiniumrpg.com/downloads/fleet/update/constellation-1.1.1.zip"
+    ]
+   },
+   "download": {
+    "name": "constellation-1.1.1.zip",
+    "url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.1.zip",
+    "sha256": "815f30a6224bc34a016fa8c273835dc97cc255c98e8cc02b4b7de4e9a754baae",
+    "bytes": 46941306
+   },
+   "notes_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.1-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.1-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/fleet/1.1.1/",
+   "compat": {
+    "fleet_link": [
+     1
+    ],
+    "comms_link": [
+     1
+    ],
+    "needs_spectre_package": ">=1.0.0"
+   },
+   "carried_spectre": {
+    "version": "1.1.1",
+    "sha256": "ac66181299f27604ef1898edc4db73ab6d469a153f9fe4e115e3963268c52f12"
+   }
+  },
   {
    "version": "1.0.1",
    "name": "Constellation 1.0.1",
