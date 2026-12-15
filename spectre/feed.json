@@ -1,12 +1,41 @@
 {
  "format": 1,
- "serial": 6,
- "expires": "2027-01-14T01:39:08Z",
+ "serial": 7,
+ "expires": "2027-01-14T06:22:39Z",
  "product": "spectre",
  "channel": "stable",
- "generated_at": "2026-12-15T01:39:08Z",
- "latest": "1.1.1",
+ "generated_at": "2026-12-15T06:22:39Z",
+ "latest": "1.1.2",
  "releases": [
+  {
+   "version": "1.1.2",
+   "name": "Spectre 1.1.2",
+   "test": false,
+   "commit": "c1e922d3bb781055d812a326d7243f0df6150e4b",
+   "published_at": "2026-12-15T05:02:31Z",
+   "notes": "### Added\n- When inviting a writer from another sim, enter the sim address and choose **Find Characters**. Spectre adds **https://** automatically if you leave it out. HTTPS is required.\n- Commanding Officers can see how much space backups use and set how long to keep them under **Admin \u203a Maintenance \u203a Backup \u203a Storage and retention**. Manual backups default to 24 hours and update backups to 3 days. Under **Ready to download**, choose **Download** to keep a complete ZIP before it expires.\n- To delete an eligible backup early, choose **Delete backup**, enter your sign-in password and confirm permanent deletion. Spectre protects backups in use or needed for **Undo**.\n\n### Changed\n- Spectre checks available disk space before making a backup. Automatic update backups can share unchanged data in private storage. Each keeps its own database snapshot, and every download is still a complete ZIP you can restore on its own.\n\n## Installing\n\n- **Running Spectre already:** sign in as the head GM and open **Admin > Update**. Spectre checks the update's signature and every file, makes a full backup by itself, then installs it.\n- **Uploading the files by hand:** upload everything inside the zip's `spectre` folder (not the folder itself) except `.env`, `storage/` and `.htaccess` files you have changed, then open **Admin > Update** and press **Finish update**.\n- **New sim:** the zip unzips into a folder named `spectre`. Follow `INSTALL.pdf` (or `INSTALL.txt`) in it.\n\nSHA-256 of spectre-1.1.2.zip: `7094fe20fa1c446ab94e5fef58b7eafa706393e1f99c45ae11507746fbc13cb5`\n",
+   "zip": {
+    "name": "spectre-1.1.2.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.2/spectre-1.1.2.zip",
+    "sha256": "7094fe20fa1c446ab94e5fef58b7eafa706393e1f99c45ae11507746fbc13cb5",
+    "bytes": 33225024,
+    "mirrors": [
+     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.2.zip"
+    ]
+   },
+   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.2-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.2-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.2/",
+   "compat": {
+    "comms_link": [
+     1
+    ],
+    "fleet_link": [
+     1
+    ],
+    "extension_api": 1
+   }
+  },
   {
    "version": "1.1.1",
    "name": "Spectre 1.1.1",
