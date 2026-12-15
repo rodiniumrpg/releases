@@ -1,12 +1,51 @@
 {
  "format": 1,
- "serial": 6,
- "expires": "2027-01-14T02:18:49Z",
+ "serial": 7,
+ "expires": "2027-01-14T06:30:17Z",
  "product": "spectre-fleet",
  "channel": "stable",
- "generated_at": "2026-12-15T02:18:49Z",
- "latest": "1.1.1",
+ "generated_at": "2026-12-15T06:30:17Z",
+ "latest": "1.1.2",
  "releases": [
+  {
+   "version": "1.1.2",
+   "name": "Constellation 1.1.2",
+   "test": false,
+   "commit": "42550d1e6bd7d5ed97c3214cd43ed72169ba465f",
+   "published_at": "2026-12-15T05:35:32Z",
+   "notes": "# Constellation 1.1.2\n\n## Backup storage\n\nOpen **Panel > Upkeep > Updates** to see how much space backups use. The owner can choose how long to keep backups and remove eligible expired copies. The latest successful update stays protected. New updates default to three days for retention and Undo. Existing choices are respected and older updates keep their original week unless the owner changes the period.\n\nThe owner can save an AES-256 encrypted rollback ZIP with a separate password. It contains private database data, the journal and previous versions of changed code. Keep a separate backup of uploads, configuration and hosted sims.\n\nConstellation checks available space before large writes and verifies the compressed database copy before installing an update. After a successful handoff it removes the extra staged Spectre ZIP only when the stored copy matches byte for byte.\n\nA failed import backup leaves the previous archive in place. Import pictures stay with each downloadable backup.\n",
+   "zip": {
+    "name": "constellation-1.1.2.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/fleet-1.1.2/constellation-1.1.2.zip",
+    "sha256": "9b7f42fe68e7d2934304ea5e21f6b0c19d5d179bed8ebb51069faab2fa515c2c",
+    "bytes": 47051091,
+    "mirrors": [
+     "https://rodiniumrpg.com/downloads/fleet/update/constellation-1.1.2.zip"
+    ]
+   },
+   "download": {
+    "name": "constellation-1.1.2.zip",
+    "url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.2.zip",
+    "sha256": "bcba2282b13e2ca79bd171fe3b64c6d7107688480aef1975489ca877493fa333",
+    "bytes": 46965855
+   },
+   "notes_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.2-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.2-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/fleet/1.1.2/",
+   "compat": {
+    "fleet_link": [
+     1
+    ],
+    "comms_link": [
+     1
+    ],
+    "needs_spectre_package": ">=1.0.0"
+   },
+   "carried_spectre": {
+    "version": "1.1.2",
+    "sha256": "7094fe20fa1c446ab94e5fef58b7eafa706393e1f99c45ae11507746fbc13cb5"
+   }
+  },
   {
    "version": "1.1.1",
    "name": "Constellation 1.1.1",
