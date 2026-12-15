@@ -1,12 +1,41 @@
 {
  "format": 1,
- "serial": 5,
- "expires": "2027-01-13T23:34:01Z",
+ "serial": 6,
+ "expires": "2027-01-14T01:39:08Z",
  "product": "spectre",
  "channel": "stable",
- "generated_at": "2026-12-14T23:34:01Z",
- "latest": "1.0.1",
+ "generated_at": "2026-12-15T01:39:08Z",
+ "latest": "1.1.1",
  "releases": [
+  {
+   "version": "1.1.1",
+   "name": "Spectre 1.1.1",
+   "test": false,
+   "commit": "53b92ff7f08374d6f609c9b0242aefcb98a4a599",
+   "published_at": "2026-12-15T01:04:28Z",
+   "notes": "### Added\n- Commanding Officers can open **Admin \u203a Maintenance \u203a Update \u203a Upload signed update** to check a newer Spectre release ZIP and review it before installing. The usual backup and undo options still apply. This option becomes available once the site runs 1.1.1.\n\n### Fixed\n- A direct update from the original Spectre 1.0.0 now saves its eight retired help files with the update backup. **Undo** puts them back. Leave those files in place on a clean 1.0.0 site.\n- If a site already running 1.0.1 or 1.1.0 blocks updates because of those files, back up first. Follow the [signed Retired guide recovery instructions](https://rodiniumrpg.com/download/#guide-recovery). Confirm that **Integrity** shows a valid signature and no differences before using **Update \u203a Check now**. The new ZIP upload option cannot install 1.1.1 on an older site.\n- On 1.1.1, **Move retired guides and recheck** on the Integrity page saves unmodified, unlisted guides in private storage. **Check now** and **Finish update** also handle these files. Edited guides, missing files and unrelated changes still need review.\n\n## Installing\n\n- **Running Spectre already:** sign in as the head GM and open **Admin > Update**. Spectre checks the update's signature and every file, makes a full backup by itself, then installs it.\n- **Uploading the files by hand:** upload everything inside the zip's `spectre` folder (not the folder itself) except `.env`, `storage/` and `.htaccess` files you have changed, then open **Admin > Update** and press **Finish update**.\n- **New sim:** the zip unzips into a folder named `spectre`. Follow `INSTALL.pdf` (or `INSTALL.txt`) in it.\n\nSHA-256 of spectre-1.1.1.zip: `ac66181299f27604ef1898edc4db73ab6d469a153f9fe4e115e3963268c52f12`\n",
+   "zip": {
+    "name": "spectre-1.1.1.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.1/spectre-1.1.1.zip",
+    "sha256": "ac66181299f27604ef1898edc4db73ab6d469a153f9fe4e115e3963268c52f12",
+    "bytes": 33211012,
+    "mirrors": [
+     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.1.zip"
+    ]
+   },
+   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.1-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.1-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.1/",
+   "compat": {
+    "comms_link": [
+     1
+    ],
+    "fleet_link": [
+     1
+    ],
+    "extension_api": 1
+   }
+  },
   {
    "version": "1.0.1",
    "name": "Spectre 1.0.1",
