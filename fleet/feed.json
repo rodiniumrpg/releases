@@ -1,37 +1,37 @@
 {
  "format": 1,
- "serial": 7,
- "expires": "2027-01-14T06:30:17Z",
+ "serial": 8,
+ "expires": "2027-01-15T21:12:58Z",
  "product": "spectre-fleet",
  "channel": "stable",
- "generated_at": "2026-12-15T06:30:17Z",
- "latest": "1.1.2",
+ "generated_at": "2026-12-16T21:12:58Z",
+ "latest": "1.1.5",
  "releases": [
   {
-   "version": "1.1.2",
-   "name": "Constellation 1.1.2",
+   "version": "1.1.5",
+   "name": "Constellation 1.1.5",
    "test": false,
-   "commit": "42550d1e6bd7d5ed97c3214cd43ed72169ba465f",
-   "published_at": "2026-12-15T05:35:32Z",
-   "notes": "# Constellation 1.1.2\n\n## Backup storage\n\nOpen **Panel > Upkeep > Updates** to see how much space backups use. The owner can choose how long to keep backups and remove eligible expired copies. The latest successful update stays protected. New updates default to three days for retention and Undo. Existing choices are respected and older updates keep their original week unless the owner changes the period.\n\nThe owner can save an AES-256 encrypted rollback ZIP with a separate password. It contains private database data, the journal and previous versions of changed code. Keep a separate backup of uploads, configuration and hosted sims.\n\nConstellation checks available space before large writes and verifies the compressed database copy before installing an update. After a successful handoff it removes the extra staged Spectre ZIP only when the stored copy matches byte for byte.\n\nA failed import backup leaves the previous archive in place. Import pictures stay with each downloadable backup.\n",
+   "commit": "328fb639fa8a4e4bc5ca410b5e169bbc8b3514bd",
+   "published_at": "2026-12-16T20:15:02Z",
+   "notes": "# Constellation 1.1.5\n\n## Discover the fleet\n\nVisitors can find public characters, recruitment details and stories from participating sims. Shared stories bring related copies together. Public search excludes private writing and member activity.\n\nFind a game now filters by group, including its subgroups. Combine this with genre, era and recruitment status.\n\nStaff can mark individual vacancies on manually listed games as checked. Editing a vacancy clears its Last checked date. A vacancy can remain visible while recruitment is paused. When a connected Spectre sim reports open recruitment, visitors can follow the application link in Open positions and apply on the sim\u2019s own site.\n\n## Layout colours\n\nIn Appearance, each public layout remembers its own accent and background colours. Preview the combination, then choose Save the look for the selected layout. Clear a colour checkbox to return to the palette default. Plain keeps the saved colours for other layouts.\n\n## Member accounts\n\nAccount pairing and fleet sign-in are available automatically on eligible connections. Each writer chooses whether to pair an existing sim account with a verified fleet member account and confirms the connection on both sites. Writers can unlink one sim without affecting their others.\n\nFleet owners can suspend or restore one verified member\u2019s access under Member accounts. Suspension ends fleet sessions and cancels recovery codes and unfinished pairings. Confirmed pairings, memberships, published work and local sim sign-ins stay intact.\n\nMy Writing Desk shows your own tags, joint post invitations, drafts, characters and unread conversation counts from paired sims. Open an item to continue on its sim. Message contents stay on the sim.\n\nEligible writers can choose Sign in with fleet and confirm the destination with their fleet member password. Each sim still decides who can sign in. Local sign-in remains available if the fleet is offline. Pairing grants no staff rights. Staff access and private messages require local sign-in.\n\n## Fleet wiki and article reports\n\nStaff can draft, review, publish and withdraw wiki articles. Fleet owners control who may edit and publish. Linked sims can submit public articles for review. After a reviewer approves a submission, a different publisher verifies the source and publishes the article.\n\nOn a public layout, owners can enable the public wiki and feature a starting article. Visitors can browse published articles by section, search and follow related articles without signing in. Plain hides public pages. Published articles reappear on a public layout if the wiki remains enabled.\n\nReaders can report a concern about a published article confidentially to fleet moderators. Sending a report leaves the article visible while staff review the concern.\n\n## Before updating\n\nKeep a current backup of the fleet database, files and uploads. This release adds tables for discovery, articles, member accounts, sign-in, sharing and article reports. Restoring an earlier database removes changes made since that backup. Update the linked sims separately to use the new sharing and sign-in features.\n\nConstellation requires InnoDB and strict SQL mode. New installations and upgrades use indexes smaller than 1,000 bytes. If an existing identity exceeds 249 characters or a table needs review, the upgrade stops before resizing those columns. Keep the backup and ask your database administrator to review the named field. Do not truncate account identifiers.\n\nUse the compact installer for a new site. For an existing installation, use the update offered for its layout. Existing standard sites remain on the standard layout. The standalone fleet archives contain no Spectre installer. Keep the separately verified Spectre archive available for provisioning.\n",
    "zip": {
-    "name": "constellation-1.1.2.zip",
-    "url": "https://github.com/rodiniumrpg/releases/releases/download/fleet-1.1.2/constellation-1.1.2.zip",
-    "sha256": "9b7f42fe68e7d2934304ea5e21f6b0c19d5d179bed8ebb51069faab2fa515c2c",
-    "bytes": 47051091,
+    "name": "constellation-1.1.5.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/fleet-1.1.5/constellation-1.1.5.zip",
+    "sha256": "a14a04e929587e22931f41828f11914196277e2555acb509620bf6c366c10d69",
+    "bytes": 13530867,
     "mirrors": [
-     "https://rodiniumrpg.com/downloads/fleet/update/constellation-1.1.2.zip"
+     "https://rodiniumrpg.com/downloads/fleet/update/constellation-1.1.5.zip"
     ]
    },
    "download": {
-    "name": "constellation-1.1.2.zip",
-    "url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.2.zip",
-    "sha256": "bcba2282b13e2ca79bd171fe3b64c6d7107688480aef1975489ca877493fa333",
-    "bytes": 46965855
+    "name": "constellation-1.1.5.zip",
+    "url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.5.zip",
+    "sha256": "fab235772dfb694121eb58a281de413edad38d9fd23d1a3f17426bf4dff09f2b",
+    "bytes": 12629473
    },
-   "notes_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.2-release-notes.md",
-   "guide_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.2-install.html",
-   "notes_page": "https://rodiniumrpg.com/releases/fleet/1.1.2/",
+   "notes_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.5-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.5-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/fleet/1.1.5/",
    "compat": {
     "fleet_link": [
      1
@@ -40,121 +40,6 @@
      1
     ],
     "needs_spectre_package": ">=1.0.0"
-   },
-   "carried_spectre": {
-    "version": "1.1.2",
-    "sha256": "7094fe20fa1c446ab94e5fef58b7eafa706393e1f99c45ae11507746fbc13cb5"
-   }
-  },
-  {
-   "version": "1.1.1",
-   "name": "Constellation 1.1.1",
-   "test": false,
-   "commit": "a6ad18d7081022c410a011ac5f84190f4614a2c5",
-   "published_at": "2026-12-15T01:51:47Z",
-   "notes": "# Constellation 1.1.1\n\n## Update from a downloaded ZIP\n\nThe site owner can now open **Panel \u203a Upkeep \u203a Updates** and choose **Upload a Constellation ZIP**. Use this option for a later release when the site cannot reach the download service. Keep the full ZIP intact. Constellation checks the signed release and the bundled Spectre package before backing up the site. The usual recovery and undo options still apply.\n\nSites running earlier versions can use **Check now** to install 1.1.1. The upload form appears after that update. Updating Constellation leaves existing sims on their own versions.\n",
-   "zip": {
-    "name": "constellation-1.1.1.zip",
-    "url": "https://github.com/rodiniumrpg/releases/releases/download/fleet-1.1.1/constellation-1.1.1.zip",
-    "sha256": "d93f99ac2fd2a91624d405a160b5b2a43e9acdae4d2abfc5a83fc3ad222083dd",
-    "bytes": 47026506,
-    "mirrors": [
-     "https://rodiniumrpg.com/downloads/fleet/update/constellation-1.1.1.zip"
-    ]
-   },
-   "download": {
-    "name": "constellation-1.1.1.zip",
-    "url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.1.zip",
-    "sha256": "815f30a6224bc34a016fa8c273835dc97cc255c98e8cc02b4b7de4e9a754baae",
-    "bytes": 46941306
-   },
-   "notes_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.1-release-notes.md",
-   "guide_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.1-install.html",
-   "notes_page": "https://rodiniumrpg.com/releases/fleet/1.1.1/",
-   "compat": {
-    "fleet_link": [
-     1
-    ],
-    "comms_link": [
-     1
-    ],
-    "needs_spectre_package": ">=1.0.0"
-   },
-   "carried_spectre": {
-    "version": "1.1.1",
-    "sha256": "ac66181299f27604ef1898edc4db73ab6d469a153f9fe4e115e3963268c52f12"
-   }
-  },
-  {
-   "version": "1.0.1",
-   "name": "Constellation 1.0.1",
-   "test": false,
-   "commit": "654413b9ec3b5e18788941ab85b2c0cd36fe54ba",
-   "published_at": "2026-12-14T18:38:24Z",
-   "notes": "# Constellation 1.0.1\n\n## Updating from 1.0.0\n\nAs the owner, open **Panel > Upkeep > Updates** and choose **Check now**. Note the recovery address shown on the page before choosing **Update to 1.0.1**. The update service supplies the archive layout that Constellation 1.0.0 expects. The download for a fresh installation opens into a folder named `constellation/`.\n\nUpdates and undo leave hosted sims in place. This release carries Spectre 1.0.1 for new hosted sims. Installing Constellation does not automatically upgrade existing sims.\n\n## Installing a new site\n\n- The Hostinger instructions explain how to open Constellation at the domain's main address.\n- The installer shows the sender address on the owner step. If mail delivery is configured, choose **Finish and send a test email** to check your inbox. A delivery error leaves the installation complete. Check the mail settings before inviting staff.\n- The release sets standard file permissions. The command-line installer no longer displays the internal database label.\n\nThe site footer now links to Rodinium Technologies.\n",
-   "zip": {
-    "name": "constellation-1.0.1.zip",
-    "url": "https://github.com/rodiniumrpg/releases/releases/download/fleet-1.0.1/constellation-1.0.1.zip",
-    "sha256": "0a2e3bfbe4a9c3b4e6960f866ae75d31cd8cc35f5d827bde4e0cc8b42d6a9fab",
-    "bytes": 46986124,
-    "mirrors": [
-     "https://rodiniumrpg.com/downloads/fleet/update/constellation-1.0.1.zip"
-    ]
-   },
-   "download": {
-    "name": "constellation-1.0.1.zip",
-    "url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.0.1.zip",
-    "sha256": "914f00e9f5b1034fea66baea7399a593bd2ca93e4b547c07e62a1db08132361e",
-    "bytes": 46901020
-   },
-   "notes_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.0.1-release-notes.md",
-   "guide_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.0.1-install.html",
-   "notes_page": "https://rodiniumrpg.com/releases/fleet/1.0.1/",
-   "compat": {
-    "fleet_link": [
-     1
-    ],
-    "comms_link": [
-     1
-    ],
-    "needs_spectre_package": ">=1.0.0"
-   },
-   "carried_spectre": {
-    "version": "1.0.1",
-    "sha256": "3a5849c871b9fe276cfc7f3f56396065bf829e5ecdfef5b1df2187ea1ba9e1c7"
-   }
-  },
-  {
-   "version": "1.0.0",
-   "name": "Constellation 1.0.0",
-   "test": false,
-   "commit": "3c1b204cc74f8eb21340b06609feedb57461fbd2",
-   "published_at": "2026-12-13T09:01:49Z",
-   "notes": "**Constellation 1.0.0**: the first public release. It carries Spectre 1.0.0 for its sims.\n\n## Installing\n\n- **New site:** unzip it and follow `INSTALL.md` in it.\n",
-   "zip": {
-    "name": "constellation-1.0.0.zip",
-    "url": "https://github.com/rodiniumrpg/releases/releases/download/fleet-1.0.0/constellation-1.0.0.zip",
-    "sha256": "98b5a6204f958044e190081bd70060633e3c14b09d8a6e83616222d1cd64f41e",
-    "bytes": 46959449,
-    "mirrors": [
-     "https://rodiniumrpg.com/downloads/fleet/constellation-1.0.0.zip"
-    ]
-   },
-   "notes_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.0.0-release-notes.md",
-   "guide_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.0.0-install.html",
-   "notes_page": "https://rodiniumrpg.com/releases/fleet/1.0.0/",
-   "compat": {
-    "fleet_link": [
-     1
-    ],
-    "comms_link": [
-     1
-    ],
-    "needs_spectre_package": ">=1.0.0"
-   },
-   "carried_spectre": {
-    "version": "1.0.0",
-    "sha256": "8f1fd9c6aa899670fd043a7c3361025c64d4b0d18b81e36ec72b295b2882db8a"
    }
   }
  ]
