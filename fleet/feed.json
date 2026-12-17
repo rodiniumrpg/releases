@@ -1,37 +1,37 @@
 {
  "format": 1,
- "serial": 8,
- "expires": "2027-01-15T21:12:58Z",
+ "serial": 10,
+ "expires": "2027-01-16T01:14:46Z",
  "product": "spectre-fleet",
  "channel": "stable",
- "generated_at": "2026-12-16T21:12:58Z",
- "latest": "1.1.5",
+ "generated_at": "2026-12-17T01:14:46Z",
+ "latest": "1.1.6",
  "releases": [
   {
-   "version": "1.1.5",
-   "name": "Constellation 1.1.5",
+   "version": "1.1.6",
+   "name": "Constellation 1.1.6",
    "test": false,
-   "commit": "328fb639fa8a4e4bc5ca410b5e169bbc8b3514bd",
-   "published_at": "2026-12-16T20:15:02Z",
-   "notes": "# Constellation 1.1.5\n\n## Discover the fleet\n\nVisitors can find public characters, recruitment details and stories from participating sims. Shared stories bring related copies together. Public search excludes private writing and member activity.\n\nFind a game now filters by group, including its subgroups. Combine this with genre, era and recruitment status.\n\nStaff can mark individual vacancies on manually listed games as checked. Editing a vacancy clears its Last checked date. A vacancy can remain visible while recruitment is paused. When a connected Spectre sim reports open recruitment, visitors can follow the application link in Open positions and apply on the sim\u2019s own site.\n\n## Layout colours\n\nIn Appearance, each public layout remembers its own accent and background colours. Preview the combination, then choose Save the look for the selected layout. Clear a colour checkbox to return to the palette default. Plain keeps the saved colours for other layouts.\n\n## Member accounts\n\nAccount pairing and fleet sign-in are available automatically on eligible connections. Each writer chooses whether to pair an existing sim account with a verified fleet member account and confirms the connection on both sites. Writers can unlink one sim without affecting their others.\n\nFleet owners can suspend or restore one verified member\u2019s access under Member accounts. Suspension ends fleet sessions and cancels recovery codes and unfinished pairings. Confirmed pairings, memberships, published work and local sim sign-ins stay intact.\n\nMy Writing Desk shows your own tags, joint post invitations, drafts, characters and unread conversation counts from paired sims. Open an item to continue on its sim. Message contents stay on the sim.\n\nEligible writers can choose Sign in with fleet and confirm the destination with their fleet member password. Each sim still decides who can sign in. Local sign-in remains available if the fleet is offline. Pairing grants no staff rights. Staff access and private messages require local sign-in.\n\n## Fleet wiki and article reports\n\nStaff can draft, review, publish and withdraw wiki articles. Fleet owners control who may edit and publish. Linked sims can submit public articles for review. After a reviewer approves a submission, a different publisher verifies the source and publishes the article.\n\nOn a public layout, owners can enable the public wiki and feature a starting article. Visitors can browse published articles by section, search and follow related articles without signing in. Plain hides public pages. Published articles reappear on a public layout if the wiki remains enabled.\n\nReaders can report a concern about a published article confidentially to fleet moderators. Sending a report leaves the article visible while staff review the concern.\n\n## Before updating\n\nKeep a current backup of the fleet database, files and uploads. This release adds tables for discovery, articles, member accounts, sign-in, sharing and article reports. Restoring an earlier database removes changes made since that backup. Update the linked sims separately to use the new sharing and sign-in features.\n\nConstellation requires InnoDB and strict SQL mode. New installations and upgrades use indexes smaller than 1,000 bytes. If an existing identity exceeds 249 characters or a table needs review, the upgrade stops before resizing those columns. Keep the backup and ask your database administrator to review the named field. Do not truncate account identifiers.\n\nUse the compact installer for a new site. For an existing installation, use the update offered for its layout. Existing standard sites remain on the standard layout. The standalone fleet archives contain no Spectre installer. Keep the separately verified Spectre archive available for provisioning.\n",
+   "commit": "fabed3c54980aac58ec5a66f9950c783b49ac639",
+   "published_at": "2026-12-17T01:12:03Z",
+   "notes": "# Constellation 1.1.6\n\nConstellation now opens its verified library and theme archives directly on hosts where PHP restricts file access with `open_basedir`. This fixes a startup and update check that could fail when a parent folder contains a dot, such as `example.org`.\n\nKeep your hosting restrictions in place. Back up your site before updating. Existing installations should use the Constellation updater.\n",
    "zip": {
-    "name": "constellation-1.1.5.zip",
-    "url": "https://github.com/rodiniumrpg/releases/releases/download/fleet-1.1.5/constellation-1.1.5.zip",
-    "sha256": "a14a04e929587e22931f41828f11914196277e2555acb509620bf6c366c10d69",
-    "bytes": 13530867,
+    "name": "constellation-1.1.6.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/fleet-1.1.6/constellation-1.1.6.zip",
+    "sha256": "bb1bd6a5ae11539f1086c90bbee4aad81c33fa99c4cc6b2a08fdac2034ebf69e",
+    "bytes": 13530979,
     "mirrors": [
-     "https://rodiniumrpg.com/downloads/fleet/update/constellation-1.1.5.zip"
+     "https://rodiniumrpg.com/downloads/fleet/update/constellation-1.1.6.zip"
     ]
    },
    "download": {
-    "name": "constellation-1.1.5.zip",
-    "url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.5.zip",
-    "sha256": "fab235772dfb694121eb58a281de413edad38d9fd23d1a3f17426bf4dff09f2b",
-    "bytes": 12629473
+    "name": "constellation-1.1.6.zip",
+    "url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.6.zip",
+    "sha256": "087d82c0b7bf81d67db82a75cef2450c6ed72486b19385dd6274f849264bda5d",
+    "bytes": 12604581
    },
-   "notes_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.5-release-notes.md",
-   "guide_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.5-install.html",
-   "notes_page": "https://rodiniumrpg.com/releases/fleet/1.1.5/",
+   "notes_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.6-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.6-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/fleet/1.1.6/",
    "compat": {
     "fleet_link": [
      1
