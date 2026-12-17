@@ -1,31 +1,31 @@
 {
  "format": 1,
- "serial": 8,
- "expires": "2027-01-15T22:00:05Z",
+ "serial": 9,
+ "expires": "2027-01-16T00:10:24Z",
  "product": "spectre",
  "channel": "stable",
- "generated_at": "2026-12-16T22:00:05Z",
- "latest": "1.1.5",
+ "generated_at": "2026-12-17T00:10:24Z",
+ "latest": "1.1.6",
  "releases": [
   {
-   "version": "1.1.5",
-   "name": "Spectre 1.1.5",
+   "version": "1.1.6",
+   "name": "Spectre 1.1.6",
    "test": false,
-   "commit": "f19cdca883ebe3beef339aaece3fd980359af3cc",
-   "published_at": "2026-12-16T21:32:47Z",
-   "notes": "# Spectre 1.1.5\n\nSpectre 1.1.5 reduces the size of database indexes to help prevent error 1071 during setup and updates. It also lets you invite several writers from other sims to one draft, improves crew roster ordering and makes setup choices clearer. On Hostinger sites using the built-in mail service, the update prevents an extra period from appearing in some password reset links.\n\n## Before you update\n\n- Keep a current backup somewhere private. Check that your host runs PHP 8.3 or later in the PHP 8 series with ZipArchive, Phar, zlib and local phar:// reads enabled. Keep phar.readonly enabled.\n- If Spectre reports a value longer than a new field limit, review the named field before retrying. Spectre stops the change instead of shortening the value. Account email addresses and manifest slugs allow up to 249 characters. The sending site's origin for a shared list allows up to 217 characters.\n\n## Install or update\n\n**Existing sim.** Sign in as the head GM, open **Admin > Maintenance > Update** and select **Check now**. Review the proposed changes, then choose **Update to Spectre 1.1.5**. Spectre makes a full backup before applying the update. Let the updater manage the files it replaces.\n\n**If you use Bookmarks or Likes.** The core update leaves these extensions and their database indexes in place. Once the core update finishes, open **Admin > Extensions > Updates**. For each installed extension, choose **Review the update** when version 1.0.1 or later is offered, then follow the review steps to install it. Each extension needs its own update to reduce its two oversized indexes. Keep your saved items in place.\n\n**New sim.** Download the Spectre 1.1.5 release ZIP and follow **INSTALL.pdf** or **INSTALL.txt** inside the spectre folder. Extract only the outer ZIP. Keep the library and theme ZIPs intact in their original locations.\n\n## For writers and GMs\n\n- Invite up to eight writers at a time from one or more sims. Each writer accepts separately. You can stop sharing with one writer while the others continue.\n- The crew roster now uses the character's department to distinguish positions with the same title. This keeps the order, colour dots and vacancy counts consistent across the roster and its editor.\n- Save several rank changes together. If an entry needs attention, the form keeps your other changes while you correct it.\n- When bringing a sim over, choose whether to keep the new address or take over the old one later. Check both addresses before continuing.\n- Explore themes by style in setup and the writer welcome tour. Look under **Clean & simple** for Focus and Arctic, or **Atmospheric** for Ember and Midnight Glass.\n\n## Connected sims\n\n- On compatible fleets, writers can pair accounts and use fleet sign-in or keep signing in locally. Pairing grants no staff rights. Staff access and private messages require local sign-in.\n- **My Writing Desk** brings together tags, joint post invitations, drafts, characters and unread conversation counts. Open an item to continue on its own sim.\n- A Commanding Officer can separately enable public character listings, published stories and recruitment information. All three start off.\n- Choose **Insert fleet reference** while writing an episode post to link to a public fleet wiki article. Wiki editors can also preview eligible articles before sending them for fleet review or bring a fleet article into the sim as a draft.\n- Shared posts keep a consistent identity across participating sims so the fleet can recognize the same story on both sites.\n\n## Earlier installations\n\nSpectre now recognizes matching files from the original 1.0.0 builds even when their signed file lists have different creation times. It preserves retired guides for Undo. Edited guides still stop the update.\n\nSHA-256 of spectre-1.1.5.zip `df7fdc8208c7398e224e4f12224b720589484a7ec6a243968fea23542a0c3e6a`\n",
+   "commit": "4ebfb569cec2d41f0ec990ac194cdffd4dcd04e8",
+   "published_at": "2026-12-17T00:09:59Z",
+   "notes": "# Spectre 1.1.6\n\nThis update fixes a path check that could block Spectre on hosts using PHP\u2019s `open_basedir` restriction when a parent directory contains a dot, such as `example.org`. Keep your existing PHP restrictions in place.\n\nBack up your sim before updating. Use Spectre\u2019s updater for an existing installation. For a new site, follow the installation guide inside the release ZIP.\n\nSHA-256 of spectre-1.1.6.zip `9c206fe8a1b03969195d54571d8fad25411566dfd177eb5315eb56d9cb22e642`\n",
    "zip": {
-    "name": "spectre-1.1.5.zip",
-    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.5/spectre-1.1.5.zip",
-    "sha256": "df7fdc8208c7398e224e4f12224b720589484a7ec6a243968fea23542a0c3e6a",
-    "bytes": 32427182,
+    "name": "spectre-1.1.6.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.6/spectre-1.1.6.zip",
+    "sha256": "9c206fe8a1b03969195d54571d8fad25411566dfd177eb5315eb56d9cb22e642",
+    "bytes": 32427266,
     "mirrors": [
-     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.5.zip"
+     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.6.zip"
     ]
    },
-   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.5-release-notes.md",
-   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.5-install.html",
-   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.5/",
+   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.6-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.6-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.6/",
    "compat": {
     "comms_link": [
      1
