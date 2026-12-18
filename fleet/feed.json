@@ -1,10 +1,10 @@
 {
  "format": 1,
- "serial": 12,
- "expires": "2027-01-17T05:43:46Z",
+ "serial": 14,
+ "expires": "2027-01-17T05:58:27Z",
  "product": "spectre-fleet",
  "channel": "stable",
- "generated_at": "2026-12-18T05:43:46Z",
+ "generated_at": "2026-12-18T05:58:27Z",
  "latest": "1.1.7",
  "releases": [
   {
@@ -13,7 +13,7 @@
    "test": false,
    "commit": "3e971858e177b0dc4ac3fc71034de5e7b76ec744",
    "published_at": "2026-12-18T05:29:52Z",
-   "notes": "# Constellation 1.1.7\n\nThis release is for new sites and existing **compact installations of 1.1.5 or 1.1.6**.\n\n**Standard installation or unsure of your layout?** Stay on your current release and wait for a compatible update. Do not upload this ZIP, put it in an update folder or extract it over an existing site.\n\n## What changed\n\nOwners can read the release notes, start an update with one click and follow the backup percentage for files and database tables. Headings and lists have more space. You will see the new progress display on updates started after installing 1.1.7.\n\n## Updating an existing compact site\n\nBack up the site and database. As owner, open **Panel > Maintenance > Updates** (or **Panel > Upkeep > Updates** with scripts off). Choose **Check now** and review the offer for this site. Save the private recovery address. Choose **Update to 1.1.7** once and keep the page open.\n\nCheck the installed version and history before retrying an interrupted update. Complete **Put it back** if offered. Connected sims keep their own versions.\n",
+   "notes": "# Constellation 1.1.7\n\n## What changed\n\nOwners can read the release notes, start an update with one click and follow the backup percentage for files and database tables. Headings and lists have more space. You will see the new progress display on updates started after installing 1.1.7.\n\n## Updating an existing site\n\nFor an existing site, use Check now and install the update only if offered. Never extract an installer over a running site.\n\nBack up the site and database. As owner, open **Panel > Maintenance > Updates** (or **Panel > Upkeep > Updates** with scripts off). Choose **Check now** and review the offer for this site. Save the private recovery address. Choose **Update to 1.1.7** once and keep the page open.\n\nCheck the installed version and history before retrying an interrupted update. Complete **Put it back** if offered. Connected sims keep their own versions.\n",
    "download": {
     "name": "constellation-1.1.7.zip",
     "url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.7.zip",
