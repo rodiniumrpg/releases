@@ -1,31 +1,31 @@
 {
  "format": 1,
- "serial": 9,
- "expires": "2027-01-16T00:10:24Z",
+ "serial": 11,
+ "expires": "2027-01-17T08:23:29Z",
  "product": "spectre",
  "channel": "stable",
- "generated_at": "2026-12-17T00:10:24Z",
- "latest": "1.1.6",
+ "generated_at": "2026-12-18T08:23:29Z",
+ "latest": "1.1.7",
  "releases": [
   {
-   "version": "1.1.6",
-   "name": "Spectre 1.1.6",
+   "version": "1.1.7",
+   "name": "Spectre 1.1.7",
    "test": false,
-   "commit": "4ebfb569cec2d41f0ec990ac194cdffd4dcd04e8",
-   "published_at": "2026-12-17T00:09:59Z",
-   "notes": "# Spectre 1.1.6\n\nThis update fixes a path check that could block Spectre on hosts using PHP\u2019s `open_basedir` restriction when a parent directory contains a dot, such as `example.org`. Keep your existing PHP restrictions in place.\n\nBack up your sim before updating. Use Spectre\u2019s updater for an existing installation. For a new site, follow the installation guide inside the release ZIP.\n\nSHA-256 of spectre-1.1.6.zip `9c206fe8a1b03969195d54571d8fad25411566dfd177eb5315eb56d9cb22e642`\n",
+   "commit": "6f70093e530f342619b2acabfdf307eede349b3b",
+   "published_at": "2026-12-18T06:51:50Z",
+   "notes": "### Writing and reading\n\n- Jump to Dashboard from the main menu and choose up to four shortcuts. See your monthly writing totals and spot drafts that have been idle for a week or longer.\n- When your CO enables unread tracking, continue with the first unread episode post or mark one episode or all episodes as read. Existing visible posts start as read. Personal logs and news stay outside the count.\n- Filter recent posts by episode, copy a published post link and preview the mission day while writing. On phones, wrapped lines stay above the editing controls.\n\n### Episodes and seasons\n\n- See the selected season's episodes and their dates before adding another. Use the suggested episode number or enter your own.\n- Review sub-episodes, gaps, overlaps and dates outside the season. Assign matching unassigned episodes together from Edit Season.\n- Duplicate an episode into a planning draft without copying posts, dates or private notes. The episode list keeps your filters.\n- Read dates with named months on public pages and beside the sim clock. The stored date format stays the same.\n\n### Crew and news\n\n- Search the roster, share filtered openings and set recruitment priorities. Vacancy checks include player-owned NPCs. Crew can share writing availability privately.\n- Choose a writer, an active character you own or an official sim byline for news. Place, align and reorder pictures in the article and pick a scheduled sim date from the calendar.\n- Check upcoming news and posts on the CO dashboard. Staff with audit access can review recent actions.\n\n### Site management\n\n- Review the release notes and start the update in one click. Track automatic backup progress before installation. Headings and lists have more room.\n- See update notices and integrity warnings above collapsed notices. Health Check shows the core version separately from packs and extensions.\n- Homepage columns start level across themes. Wrapped wiki paragraphs line up with the text of their bullet.\n\n## Installing\n\n- **Existing sim** \u2014 Sign in as the head GM. Open **Admin > Maintenance > Update**, choose **Check now**, then **Update to Spectre 1.1.7** when offered. Wait for the automatic backup and update to finish. Never copy the ZIP over an existing installation.\n- **New sim** \u2014 Follow the [installation guide](https://rodiniumrpg.com/downloads/spectre/spectre-1.1.7-install.html). The ZIP opens into a folder named `spectre` and includes `INSTALL.pdf` and `INSTALL.txt`.\n\nSHA-256 of spectre-1.1.7.zip: `a1dd8b4550cc33812f0d034fa4567486924a069b2306e52ea0dd37089732abd8`\n",
    "zip": {
-    "name": "spectre-1.1.6.zip",
-    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.6/spectre-1.1.6.zip",
-    "sha256": "9c206fe8a1b03969195d54571d8fad25411566dfd177eb5315eb56d9cb22e642",
-    "bytes": 32427266,
+    "name": "spectre-1.1.7.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.7/spectre-1.1.7.zip",
+    "sha256": "a1dd8b4550cc33812f0d034fa4567486924a069b2306e52ea0dd37089732abd8",
+    "bytes": 32474924,
     "mirrors": [
-     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.6.zip"
+     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.7.zip"
     ]
    },
-   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.6-release-notes.md",
-   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.6-install.html",
-   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.6/",
+   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.7-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.7-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.7/",
    "compat": {
     "comms_link": [
      1
