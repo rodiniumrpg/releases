@@ -1,12 +1,38 @@
 {
  "format": 1,
- "serial": 10,
- "expires": "2027-01-16T01:14:46Z",
+ "serial": 12,
+ "expires": "2027-01-17T05:43:46Z",
  "product": "spectre-fleet",
  "channel": "stable",
- "generated_at": "2026-12-17T01:14:46Z",
- "latest": "1.1.6",
+ "generated_at": "2026-12-18T05:43:46Z",
+ "latest": "1.1.7",
  "releases": [
+  {
+   "version": "1.1.7",
+   "name": "Constellation 1.1.7",
+   "test": false,
+   "commit": "3e971858e177b0dc4ac3fc71034de5e7b76ec744",
+   "published_at": "2026-12-18T05:29:52Z",
+   "notes": "# Constellation 1.1.7\n\nThis release is for new sites and existing **compact installations of 1.1.5 or 1.1.6**.\n\n**Standard installation or unsure of your layout?** Stay on your current release and wait for a compatible update. Do not upload this ZIP, put it in an update folder or extract it over an existing site.\n\n## What changed\n\nOwners can read the release notes, start an update with one click and follow the backup percentage for files and database tables. Headings and lists have more space. You will see the new progress display on updates started after installing 1.1.7.\n\n## Updating an existing compact site\n\nBack up the site and database. As owner, open **Panel > Maintenance > Updates** (or **Panel > Upkeep > Updates** with scripts off). Choose **Check now** and review the offer for this site. Save the private recovery address. Choose **Update to 1.1.7** once and keep the page open.\n\nCheck the installed version and history before retrying an interrupted update. Complete **Put it back** if offered. Connected sims keep their own versions.\n",
+   "download": {
+    "name": "constellation-1.1.7.zip",
+    "url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.7.zip",
+    "sha256": "8c84ea48c6722276e9acfbb727d647dde3dd10438f84200ec846a83df2edaa2b",
+    "bytes": 12612900
+   },
+   "notes_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.7-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.7-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/fleet/1.1.7/",
+   "compat": {
+    "fleet_link": [
+     1
+    ],
+    "comms_link": [
+     1
+    ],
+    "needs_spectre_package": ">=1.0.0"
+   }
+  },
   {
    "version": "1.1.6",
    "name": "Constellation 1.1.6",
