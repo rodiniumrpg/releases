@@ -1,31 +1,31 @@
 {
  "format": 1,
- "serial": 11,
- "expires": "2027-01-17T08:23:29Z",
+ "serial": 13,
+ "expires": "2027-01-17T11:35:28Z",
  "product": "spectre",
  "channel": "stable",
- "generated_at": "2026-12-18T08:23:29Z",
- "latest": "1.1.7",
+ "generated_at": "2026-12-18T11:35:28Z",
+ "latest": "1.1.8",
  "releases": [
   {
-   "version": "1.1.7",
-   "name": "Spectre 1.1.7",
+   "version": "1.1.8",
+   "name": "Spectre 1.1.8",
    "test": false,
-   "commit": "6f70093e530f342619b2acabfdf307eede349b3b",
-   "published_at": "2026-12-18T06:51:50Z",
-   "notes": "### Writing and reading\n\n- Jump to Dashboard from the main menu and choose up to four shortcuts. See your monthly writing totals and spot drafts that have been idle for a week or longer.\n- When your CO enables unread tracking, continue with the first unread episode post or mark one episode or all episodes as read. Existing visible posts start as read. Personal logs and news stay outside the count.\n- Filter recent posts by episode, copy a published post link and preview the mission day while writing. On phones, wrapped lines stay above the editing controls.\n\n### Episodes and seasons\n\n- See the selected season's episodes and their dates before adding another. Use the suggested episode number or enter your own.\n- Review sub-episodes, gaps, overlaps and dates outside the season. Assign matching unassigned episodes together from Edit Season.\n- Duplicate an episode into a planning draft without copying posts, dates or private notes. The episode list keeps your filters.\n- Read dates with named months on public pages and beside the sim clock. The stored date format stays the same.\n\n### Crew and news\n\n- Search the roster, share filtered openings and set recruitment priorities. Vacancy checks include player-owned NPCs. Crew can share writing availability privately.\n- Choose a writer, an active character you own or an official sim byline for news. Place, align and reorder pictures in the article and pick a scheduled sim date from the calendar.\n- Check upcoming news and posts on the CO dashboard. Staff with audit access can review recent actions.\n\n### Site management\n\n- Review the release notes and start the update in one click. Track automatic backup progress before installation. Headings and lists have more room.\n- See update notices and integrity warnings above collapsed notices. Health Check shows the core version separately from packs and extensions.\n- Homepage columns start level across themes. Wrapped wiki paragraphs line up with the text of their bullet.\n\n## Installing\n\n- **Existing sim** \u2014 Sign in as the head GM. Open **Admin > Maintenance > Update**, choose **Check now**, then **Update to Spectre 1.1.7** when offered. Wait for the automatic backup and update to finish. Never copy the ZIP over an existing installation.\n- **New sim** \u2014 Follow the [installation guide](https://rodiniumrpg.com/downloads/spectre/spectre-1.1.7-install.html). The ZIP opens into a folder named `spectre` and includes `INSTALL.pdf` and `INSTALL.txt`.\n\nSHA-256 of spectre-1.1.7.zip: `a1dd8b4550cc33812f0d034fa4567486924a069b2306e52ea0dd37089732abd8`\n",
+   "commit": "6b9966d0f3f72fbe80f1325fa97f94ad06206de3",
+   "published_at": "2026-12-18T11:34:07Z",
+   "notes": "### Bringing a sim into Spectre\n\n- During a new installation, Spectre can suggest a sim it finds in the folder where you uploaded the two files or one folder below it. Check the address on **Start**. If the right sim is missing, you can still enter its address yourself.\n- If you already connected to the old sim's database during setup, you may be able to use that connection again for up to 30 minutes in the same browser. Check the database name before choosing it. You can still upload an export or enter a read-only login.\n- You choose what to bring over and which address to use. A suggestion alone never starts an import or moves your old site.\n\n### Installing\n\n- **New sim**. Choose [Download Spectre](https://rodiniumrpg.com/download/#spectre) once to get two separate files. Allow multiple downloads if your browser asks. If only one file arrives, use **Missing a file?** on the download page. Upload spectre.php and spectre-1.1.8.zip side by side. Leave spectre-1.1.8.zip closed. Open spectre.php on your site, then choose **Verify and extract**. Choose **Starting fresh** for a brand-new sim. See the [installation guide](https://rodiniumrpg.com/downloads/spectre/spectre-1.1.8-install.html) for the full steps.\n- **Existing Spectre sim**. Sign in as the head GM. Open **Admin > Maintenance > Update**, choose **Check now**, then **Update to Spectre 1.1.8** when offered. Let the backup and update finish. For a manual update, use the signed spectre-1.1.8.zip. Never copy the ZIP over an existing installation.\n",
    "zip": {
-    "name": "spectre-1.1.7.zip",
-    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.7/spectre-1.1.7.zip",
-    "sha256": "a1dd8b4550cc33812f0d034fa4567486924a069b2306e52ea0dd37089732abd8",
-    "bytes": 32474924,
+    "name": "spectre-1.1.8.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.8/spectre-1.1.8.zip",
+    "sha256": "3c6c8032488d5f1c05d969d7356661145d7e5375019dac0c50125326db308001",
+    "bytes": 32449221,
     "mirrors": [
-     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.7.zip"
+     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.8.zip"
     ]
    },
-   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.7-release-notes.md",
-   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.7-install.html",
-   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.7/",
+   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.8-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.8-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.8/",
    "compat": {
     "comms_link": [
      1
