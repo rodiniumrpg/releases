@@ -1,31 +1,31 @@
 {
  "format": 1,
- "serial": 13,
- "expires": "2027-01-17T11:35:28Z",
+ "serial": 15,
+ "expires": "2027-01-18T00:46:46Z",
  "product": "spectre",
  "channel": "stable",
- "generated_at": "2026-12-18T11:35:28Z",
- "latest": "1.1.8",
+ "generated_at": "2026-12-19T00:46:46Z",
+ "latest": "1.1.9",
  "releases": [
   {
-   "version": "1.1.8",
-   "name": "Spectre 1.1.8",
+   "version": "1.1.9",
+   "name": "Spectre 1.1.9",
    "test": false,
-   "commit": "6b9966d0f3f72fbe80f1325fa97f94ad06206de3",
-   "published_at": "2026-12-18T11:34:07Z",
-   "notes": "### Bringing a sim into Spectre\n\n- During a new installation, Spectre can suggest a sim it finds in the folder where you uploaded the two files or one folder below it. Check the address on **Start**. If the right sim is missing, you can still enter its address yourself.\n- If you already connected to the old sim's database during setup, you may be able to use that connection again for up to 30 minutes in the same browser. Check the database name before choosing it. You can still upload an export or enter a read-only login.\n- You choose what to bring over and which address to use. A suggestion alone never starts an import or moves your old site.\n\n### Installing\n\n- **New sim**. Choose [Download Spectre](https://rodiniumrpg.com/download/#spectre) once to get two separate files. Allow multiple downloads if your browser asks. If only one file arrives, use **Missing a file?** on the download page. Upload spectre.php and spectre-1.1.8.zip side by side. Leave spectre-1.1.8.zip closed. Open spectre.php on your site, then choose **Verify and extract**. Choose **Starting fresh** for a brand-new sim. See the [installation guide](https://rodiniumrpg.com/downloads/spectre/spectre-1.1.8-install.html) for the full steps.\n- **Existing Spectre sim**. Sign in as the head GM. Open **Admin > Maintenance > Update**, choose **Check now**, then **Update to Spectre 1.1.8** when offered. Let the backup and update finish. For a manual update, use the signed spectre-1.1.8.zip. Never copy the ZIP over an existing installation.\n",
+   "commit": "b97e8d48a98d29d4227e26a602dadf051ad11c5b",
+   "published_at": "2026-12-19T00:45:46Z",
+   "notes": "### On the dashboard\n\nGMs can read what\u2019s new in Spectre above their dashboard notices. Dismiss a release for yourself and the next one will appear automatically. Security alerts stay visible until the update is installed. Only the head GM can review and install updates.\n\n### Mission planning\n\nChoose a text box or two columns for each Fact Card. Adjust the space for labels and details. Spectre keeps both versions when you switch formats.\n\n### Email notifications\n\nWhen a writer saves a post, Spectre can start sending ready notifications without waiting for another page visit. Quiet hours and scheduled mail still apply. Sites with an active scheduled worker continue to use it.\n\nIf readers see sender warnings, the head GM can now open **Admin \u203a Website \u203a Site settings \u203a Email \u203a Email signing**. For built-in mail, Spectre shows the public record to add to your domain and checks it before you send a test to yourself. Signing stays off until you confirm the result. You can skip this if your mail already works well.",
    "zip": {
-    "name": "spectre-1.1.8.zip",
-    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.8/spectre-1.1.8.zip",
-    "sha256": "3c6c8032488d5f1c05d969d7356661145d7e5375019dac0c50125326db308001",
-    "bytes": 32449221,
+    "name": "spectre-1.1.9.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.9/spectre-1.1.9.zip",
+    "sha256": "bd71b9865a8afe6e6cf62c741749cc009552baf68f765d6665e2cd67c5830961",
+    "bytes": 32463630,
     "mirrors": [
-     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.8.zip"
+     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.9.zip"
     ]
    },
-   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.8-release-notes.md",
-   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.8-install.html",
-   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.8/",
+   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.9-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.9-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.9/",
    "compat": {
     "comms_link": [
      1
