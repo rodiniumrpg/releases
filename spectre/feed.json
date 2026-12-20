@@ -1,31 +1,31 @@
 {
  "format": 1,
- "serial": 15,
- "expires": "2027-01-18T00:46:46Z",
+ "serial": 17,
+ "expires": "2027-01-19T02:54:33Z",
  "product": "spectre",
  "channel": "stable",
- "generated_at": "2026-12-19T00:46:46Z",
- "latest": "1.1.9",
+ "generated_at": "2026-12-20T02:54:33Z",
+ "latest": "1.1.10",
  "releases": [
   {
-   "version": "1.1.9",
-   "name": "Spectre 1.1.9",
+   "version": "1.1.10",
+   "name": "Spectre 1.1.10",
    "test": false,
-   "commit": "b97e8d48a98d29d4227e26a602dadf051ad11c5b",
-   "published_at": "2026-12-19T00:45:46Z",
-   "notes": "### On the dashboard\n\nGMs can read what\u2019s new in Spectre above their dashboard notices. Dismiss a release for yourself and the next one will appear automatically. Security alerts stay visible until the update is installed. Only the head GM can review and install updates.\n\n### Mission planning\n\nChoose a text box or two columns for each Fact Card. Adjust the space for labels and details. Spectre keeps both versions when you switch formats.\n\n### Email notifications\n\nWhen a writer saves a post, Spectre can start sending ready notifications without waiting for another page visit. Quiet hours and scheduled mail still apply. Sites with an active scheduled worker continue to use it.\n\nIf readers see sender warnings, the head GM can now open **Admin \u203a Website \u203a Site settings \u203a Email \u203a Email signing**. For built-in mail, Spectre shows the public record to add to your domain and checks it before you send a test to yourself. Signing stays off until you confirm the result. You can skip this if your mail already works well.",
+   "commit": "e61f83e8b6a3ff76ce6d627e9fe7543c3f0578b1",
+   "published_at": "2026-12-20T02:54:21Z",
+   "notes": "### Drafts on the dashboard\n\nA post waiting for your tag now shows only under **Posts Awaiting Your Tag**, not under **My Drafts** as well. It moves to **My Drafts** once your tag is in. Both lists show the same details, such as the story date, episode, age and last tag. The **My drafts** page is split the same way, with posts waiting for your tag on the left.\n\n**Quick actions** takes up much less room. Select its title to fold it away. Your browser remembers the choice.\n\n**My writing** for the month is now one line under the counts at the top.\n\n### Setting up a new sim\n\nSetup is now four short steps instead of seven. It asks how you want to start first. If it finds your old site, that is already picked. If not, a fresh sim is. After that it asks only for what your choice needs: Spectre's new database and, if you are bringing a sim over, your old sim's. You can also use your old sim's database for both. Spectre keeps its own tables separate and never changes the old ones. Spectre fills in what it can work out, such as your time zone and starter pack, and folds away what most people never change. The last step makes your account and finishes, with email ready to use as it is. If you are bringing a sim from an old site, setup shows both addresses and keeps Spectre where it is unless you say otherwise.\n\n### Site fence\n\nThe site fence keeps a sim's code inside its own folder. It used to be on all the time, which got in the way of moving and importing sims. It is now off until you need it. It turns on by itself when the head GM allows their own extensions or an unsigned extension is switched on, and off again when neither is so. Admin \u203a Maintenance \u203a Health check \u203a Integrity says whether it is on, and why. If it stops a move or slows an import, Spectre tells you what to switch off first.",
    "zip": {
-    "name": "spectre-1.1.9.zip",
-    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.9/spectre-1.1.9.zip",
-    "sha256": "bd71b9865a8afe6e6cf62c741749cc009552baf68f765d6665e2cd67c5830961",
-    "bytes": 32463630,
+    "name": "spectre-1.1.10.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.10/spectre-1.1.10.zip",
+    "sha256": "5ae6da7037df7fdce42e0aa31cae19bde74904cf4aabb4a7ae67c229ccb2d998",
+    "bytes": 32487695,
     "mirrors": [
-     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.9.zip"
+     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.10.zip"
     ]
    },
-   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.9-release-notes.md",
-   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.9-install.html",
-   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.9/",
+   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.10-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.10-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.10/",
    "compat": {
     "comms_link": [
      1
