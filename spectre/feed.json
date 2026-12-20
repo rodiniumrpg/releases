@@ -1,31 +1,31 @@
 {
  "format": 1,
- "serial": 17,
- "expires": "2027-01-19T02:54:33Z",
+ "serial": 19,
+ "expires": "2027-01-19T12:35:00Z",
  "product": "spectre",
  "channel": "stable",
- "generated_at": "2026-12-20T02:54:33Z",
- "latest": "1.1.10",
+ "generated_at": "2026-12-20T12:35:00Z",
+ "latest": "1.1.12",
  "releases": [
   {
-   "version": "1.1.10",
-   "name": "Spectre 1.1.10",
+   "version": "1.1.12",
+   "name": "Spectre 1.1.12",
    "test": false,
-   "commit": "e61f83e8b6a3ff76ce6d627e9fe7543c3f0578b1",
-   "published_at": "2026-12-20T02:54:21Z",
-   "notes": "### Drafts on the dashboard\n\nA post waiting for your tag now shows only under **Posts Awaiting Your Tag**, not under **My Drafts** as well. It moves to **My Drafts** once your tag is in. Both lists show the same details, such as the story date, episode, age and last tag. The **My drafts** page is split the same way, with posts waiting for your tag on the left.\n\n**Quick actions** takes up much less room. Select its title to fold it away. Your browser remembers the choice.\n\n**My writing** for the month is now one line under the counts at the top.\n\n### Setting up a new sim\n\nSetup is now four short steps instead of seven. It asks how you want to start first. If it finds your old site, that is already picked. If not, a fresh sim is. After that it asks only for what your choice needs: Spectre's new database and, if you are bringing a sim over, your old sim's. You can also use your old sim's database for both. Spectre keeps its own tables separate and never changes the old ones. Spectre fills in what it can work out, such as your time zone and starter pack, and folds away what most people never change. The last step makes your account and finishes, with email ready to use as it is. If you are bringing a sim from an old site, setup shows both addresses and keeps Spectre where it is unless you say otherwise.\n\n### Site fence\n\nThe site fence keeps a sim's code inside its own folder. It used to be on all the time, which got in the way of moving and importing sims. It is now off until you need it. It turns on by itself when the head GM allows their own extensions or an unsigned extension is switched on, and off again when neither is so. Admin \u203a Maintenance \u203a Health check \u203a Integrity says whether it is on, and why. If it stops a move or slows an import, Spectre tells you what to switch off first.",
+   "commit": "e54ff2c4e88960ab72c8db6f3d32f9357b14a6f1",
+   "published_at": "2026-12-20T12:29:22Z",
+   "notes": "### Fewer emails\n\nMany web hosts limit how many emails a site can send in a day. Saving a joint post now sends one email addressed to all its other writers, instead of a separate email to each. A published post does the same for the crew. Everyone on the email can see the other addresses on it, and the standard privacy page now says so. If your sim has its own privacy page, add a line about it there.\n\nNotification settings work as before. Anyone who has quiet hours or the daily digest on still gets theirs separately, at their own time.\n\n### Quick actions\n\nWhen you fold **Quick actions** away, only a small line is left instead of an empty box. It stays folded for you wherever you sign in. Until now only the browser remembered it.\n\nYou can also put your shortcuts in the order you want. Select **Customize**, then drag them or use the arrows. To take Quick actions off your dashboard, select **Hide quick actions** there. To show it again, open **My Account > Theme & display settings**.\n\n### Character pictures on posts\n\nPosts show each character's current picture again, on old posts too. Change the main picture on a bio and every post with that character follows, so a badly cropped picture from an import only needs fixing once.\n\n### Security\n\nLibraries that Spectre uses for web requests, email and file uploads are updated to their latest security fixes. A crafted address or form entry can no longer make the error log grow far beyond its size.",
    "zip": {
-    "name": "spectre-1.1.10.zip",
-    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.10/spectre-1.1.10.zip",
-    "sha256": "5ae6da7037df7fdce42e0aa31cae19bde74904cf4aabb4a7ae67c229ccb2d998",
-    "bytes": 32487695,
+    "name": "spectre-1.1.12.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.12/spectre-1.1.12.zip",
+    "sha256": "bc12947f4818737c0094a40c84a5bee269a020cafc4fabd86f7a0ac56b3a0b0d",
+    "bytes": 32500216,
     "mirrors": [
-     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.10.zip"
+     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.12.zip"
     ]
    },
-   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.10-release-notes.md",
-   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.10-install.html",
-   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.10/",
+   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.12-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.12-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.12/",
    "compat": {
     "comms_link": [
      1
