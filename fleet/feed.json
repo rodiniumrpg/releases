@@ -1,12 +1,38 @@
 {
  "format": 1,
- "serial": 14,
- "expires": "2027-01-17T05:58:27Z",
+ "serial": 16,
+ "expires": "2027-01-20T10:03:06Z",
  "product": "spectre-fleet",
  "channel": "stable",
- "generated_at": "2026-12-18T05:58:27Z",
- "latest": "1.1.7",
+ "generated_at": "2026-12-21T10:03:06Z",
+ "latest": "1.1.8",
  "releases": [
+  {
+   "version": "1.1.8",
+   "name": "Constellation 1.1.8",
+   "test": false,
+   "commit": "b5cf08d9ab360bc9017d515b7deeba227d87c438",
+   "published_at": "2026-12-21T09:59:17Z",
+   "notes": "# Constellation 1.1.8\n\nWhen you bring a fleet over, you can see which banners, emblems and ship pictures are available. If a picture is missing, you can try again. A missing preview no longer hides a picture that copied successfully.\n\nSetup works more reliably when your fleet shares an address with another site. On hosts that cannot run the packaged libraries directly, Constellation checks the files and uses a private copy automatically.\n\nOn Windows, Constellation now recognizes backup files when a folder address uses both types of slash.\n\nFleet owners can install this update from **Panel > Maintenance > Updates**.\n",
+   "download": {
+    "name": "constellation-1.1.8.zip",
+    "url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.8.zip",
+    "sha256": "19aaaa29170096d44deb88d913f6a72ff2fdc698fd7799375fe1e46d1d83345e",
+    "bytes": 12615970
+   },
+   "notes_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.8-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.8-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/fleet/1.1.8/",
+   "compat": {
+    "fleet_link": [
+     1
+    ],
+    "comms_link": [
+     1
+    ],
+    "needs_spectre_package": ">=1.0.0"
+   }
+  },
   {
    "version": "1.1.7",
    "name": "Constellation 1.1.7",
