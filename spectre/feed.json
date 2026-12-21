@@ -1,31 +1,31 @@
 {
  "format": 1,
- "serial": 19,
- "expires": "2027-01-19T12:35:00Z",
+ "serial": 21,
+ "expires": "2027-01-19T23:52:24Z",
  "product": "spectre",
  "channel": "stable",
- "generated_at": "2026-12-20T12:35:00Z",
- "latest": "1.1.12",
+ "generated_at": "2026-12-20T23:52:24Z",
+ "latest": "1.1.13",
  "releases": [
   {
-   "version": "1.1.12",
-   "name": "Spectre 1.1.12",
+   "version": "1.1.13",
+   "name": "Spectre 1.1.13",
    "test": false,
-   "commit": "e54ff2c4e88960ab72c8db6f3d32f9357b14a6f1",
-   "published_at": "2026-12-20T12:29:22Z",
-   "notes": "### Fewer emails\n\nMany web hosts limit how many emails a site can send in a day. Saving a joint post now sends one email addressed to all its other writers, instead of a separate email to each. A published post does the same for the crew. Everyone on the email can see the other addresses on it, and the standard privacy page now says so. If your sim has its own privacy page, add a line about it there.\n\nNotification settings work as before. Anyone who has quiet hours or the daily digest on still gets theirs separately, at their own time.\n\n### Quick actions\n\nWhen you fold **Quick actions** away, only a small line is left instead of an empty box. It stays folded for you wherever you sign in. Until now only the browser remembered it.\n\nYou can also put your shortcuts in the order you want. Select **Customize**, then drag them or use the arrows. To take Quick actions off your dashboard, select **Hide quick actions** there. To show it again, open **My Account > Theme & display settings**.\n\n### Character pictures on posts\n\nPosts show each character's current picture again, on old posts too. Change the main picture on a bio and every post with that character follows, so a badly cropped picture from an import only needs fixing once.\n\n### Security\n\nLibraries that Spectre uses for web requests, email and file uploads are updated to their latest security fixes. A crafted address or form entry can no longer make the error log grow far beyond its size.",
+   "commit": "25cdb9ca22dd9e2ba602741700ecaac635918f48",
+   "published_at": "2026-12-20T23:31:39Z",
+   "notes": "### Writing on a phone\n\nOn some iPhones the writing bar (bold, italics, Paste, Save draft) sat in the middle of the writing box while the keyboard was up, covering what you were typing. It now sits right on top of the keyboard.\n\nAlso on phones:\n\n- Tapping a search box, a list or a form field no longer zooms the page in on an iPhone.\n- **Admin > Uploads** fits the screen on small phones.\n- In the visual departments editor, long position names wrap instead of running off the screen.\n- The links at the foot of the page are far enough apart to tap the right one.",
    "zip": {
-    "name": "spectre-1.1.12.zip",
-    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.12/spectre-1.1.12.zip",
-    "sha256": "bc12947f4818737c0094a40c84a5bee269a020cafc4fabd86f7a0ac56b3a0b0d",
-    "bytes": 32500216,
+    "name": "spectre-1.1.13.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.13/spectre-1.1.13.zip",
+    "sha256": "00970b61d1053eef7af522725688dfb6d927d37ef50191c0df1017c6f03fdcc1",
+    "bytes": 32500694,
     "mirrors": [
-     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.12.zip"
+     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.13.zip"
     ]
    },
-   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.12-release-notes.md",
-   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.12-install.html",
-   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.12/",
+   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.13-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.13-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.13/",
    "compat": {
     "comms_link": [
      1
