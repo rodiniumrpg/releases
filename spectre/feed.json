@@ -1,31 +1,31 @@
 {
  "format": 1,
- "serial": 25,
- "expires": "2027-01-21T07:11:24Z",
+ "serial": 27,
+ "expires": "2027-01-21T21:56:53Z",
  "product": "spectre",
  "channel": "stable",
- "generated_at": "2026-12-22T07:11:24Z",
- "latest": "1.1.21",
+ "generated_at": "2026-12-22T21:56:53Z",
+ "latest": "1.1.22",
  "releases": [
   {
-   "version": "1.1.21",
-   "name": "Spectre 1.1.21",
+   "version": "1.1.22",
+   "name": "Spectre 1.1.22",
    "test": false,
-   "commit": "857b10252d148a1941fe02877f50bb06604e1337",
-   "published_at": "2026-12-22T07:00:57Z",
-   "notes": "### Check a declined settings file request\n\nWhen a host returns HTTP 406, Spectre checks the response for exposed settings. It compares the protection rules and tests a public file alongside the private files. The result explains what the server returned and which checks could be completed.\n\n### Feature an episode on the front page\n\nOpen the Current Episode block to choose which active episode appears first. By default, the block shows the one that started most recently. Turn on **Show all current episodes** to include the others below it.\n\n### Plan episodes without a season\n\nChoose **No season** in Story Planning to see unassigned episodes. Select **Add a plan** to get started. If you assign the episode to a season later, its plan goes with it. Outlines and check-ins appear only when you select a season.\n\n### Set episode dates after importing your site\n\nFinish typing a date before linked episodes move. If a move would put a date outside the supported range, the other dates stay in place.\n\nEpisodes keep their original order and season assignments. For episodes without dates, suggestions place upcoming stories after your sim date and running stories across it. You can leave an episode without a season. If an episode has no posts or planned mission days, you can leave both dates blank.",
+   "commit": "027c728d3cf0e91a2a3706ac1b0c4be239e6940a",
+   "published_at": "2026-12-22T21:38:10Z",
+   "notes": "### Writing on a phone\n\nScroll through a long post or personal log while the keyboard is open. The editor keeps your place as you type, makes room for the writing bar when you rotate your phone and keeps pasted text in view. If you leave the editor before a paste finishes, the paste is cancelled.\n\n### Departments and crew\n\nThe public Departments page now groups companies, squadrons and other sub-departments under their parent. Open a department to see the crew of each unit. The Crew Manifest respects Command position order and keeps the Chief of the Boat behind the Commanding Officer, Executive Officer and Second Officer, even for a second assignment. Command defaults to red when you have not chosen a colour.\n\nTurn on Members have callsigns for a department to include all its sub-departments. Their edit pages link to the department that controls the setting. Turning it off also switches off the departments below it. This leaves existing character call signs in place.\n\n### Get extensions\n\nUse the Extensions filter or search by name alongside Looks and packs. Cards show what is installed and which extensions you need first.",
    "zip": {
-    "name": "spectre-1.1.21.zip",
-    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.21/spectre-1.1.21.zip",
-    "sha256": "6f2e3542d3ec0ceb68f3e6bd265c3b0e37bfbdc0dbefba1073f384122784661f",
-    "bytes": 32792441,
+    "name": "spectre-1.1.22.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.22/spectre-1.1.22.zip",
+    "sha256": "b044611762e124514ae94de30ac68fa15f627650361f5748f5e86cd2928193a9",
+    "bytes": 32797646,
     "mirrors": [
-     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.21.zip"
+     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.22.zip"
     ]
    },
-   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.21-release-notes.md",
-   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.21-install.html",
-   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.21/",
+   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.22-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.22-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.22/",
    "compat": {
     "comms_link": [
      1
