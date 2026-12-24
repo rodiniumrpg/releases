@@ -1,31 +1,31 @@
 {
  "format": 1,
- "serial": 29,
- "expires": "2027-01-23T16:02:43Z",
+ "serial": 30,
+ "expires": "2027-01-23T23:24:39Z",
  "product": "spectre",
  "channel": "stable",
- "generated_at": "2026-12-24T16:02:43Z",
- "latest": "1.1.24",
+ "generated_at": "2026-12-24T23:24:39Z",
+ "latest": "1.1.25",
  "releases": [
   {
-   "version": "1.1.24",
-   "name": "Spectre 1.1.24",
+   "version": "1.1.25",
+   "name": "Spectre 1.1.25",
    "test": false,
-   "commit": "58b0d37505627e8ea02ba60b202b9cfe060a7ad4",
-   "published_at": "2026-12-24T16:02:43Z",
-   "notes": "### Extension settings in one place\n\nAdmin > Extensions > Settings now shows each extension's own settings and pages right inside the panel, in the look your site uses. There is no second site header or menu inside it any more.\n\nPick an extension on the left. Its settings and the things it manages (for example awards and nominations, or holidays) open as tabs on the right, with Save and Cancel in the panel. Messages and mistakes to fix show in the panel too. The page remembers the extension and tab you were on after you save or reload.\n\nThe search box above the list finds an extension by its name, or any of its settings by their words, and opens that setting with it marked. Find in menu and Find anything find them too, for anyone who may open Extensions > Settings. While an extension's tab is open there, the side menu marks Extensions > Settings, not the extension's own page. You can hide extensions that have nothing to set, and each one is marked On, Off or Missing. An extension that is switched off shows its settings without letting you change them, with a button to switch it on. On a phone the list becomes a drop-down.\n\nIf you change something and try to leave without saving, the page asks first. A few pages that only work on their own, such as Site import's steps, show a clear Open full page button instead.\n\n### Fixes and safety\n\n- The settings search lists only the words of each setting's own label. It no longer takes in text saved inside a field, and it lists a setting only for the people who may see it.\n- An extension's info tabs inside Extensions > Settings show only to people who may open that extension's Admin pages.\n- A tab can only open its own extension's pages, or that extension's own Settings page. Another extension cannot add tabs to it.\n- Text in a text box, and code examples, are left exactly as saved when a page opens in the panel.\n- A form sent from a page inside the panel stays in the panel, even when the form is on a page that came back from another form.\n- A page that keeps sending itself somewhere else now stops with a message, instead of loading forever.\n- A picture setting takes pictures only. It no longer takes documents or SVG drawings.\n- Settings spread over several tabs, such as Discord's notices and colours, can all be found by the search, including two settings with the same name on different tabs.\n- Installing an extension no longer shows a stray \"Download its data first?\" line from another extension.\n\n### For extension makers\n\nExtensions can now add their own tabs to Extensions > Settings, and their settings can be drop-down choices, longer text, colours and pictures from the Media Library, grouped under headings and tabs. New extensions made with the extension builder get this from the start. The extension guides explain how.",
+   "commit": "f0e398cd88e503ddfe85bda1d54edaccc11d5372",
+   "published_at": "2026-12-24T23:24:39Z",
+   "notes": "### Extension settings\n\n- Choosing another extension in the list, one of its tabs, or another extension in the drop-down on a phone now keeps your place on the page. It no longer jumps back to the top.\n- The list shows only extensions that have something to set or manage, so the \"Hide extensions with nothing to set\" tick is gone. The others are still under Admin > Extensions > Installed extensions.\n\n### Extension updates in one place\n\n- Extension updates are now under Admin > Extensions > Updates, above the theme and genre pack updates. Admin > Maintenance > Update says how many are waiting and links there, and still warns about extensions a coming Spectre version would stop.\n- **Update all** updates every waiting extension in one go. A breaking update or community code still needs its own tick, so Update all leaves those for their own Update button. Each update is checked like an install and keeps the extension's switch and data.\n- Extensions install and update one at a time, and wait while a Spectre update is open.",
    "zip": {
-    "name": "spectre-1.1.24.zip",
-    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.24/spectre-1.1.24.zip",
-    "sha256": "e78271918ff3d56e419e4db0d06be75ac129591c9a6864bc3f0e73500189e69f",
-    "bytes": 33937846,
+    "name": "spectre-1.1.25.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.25/spectre-1.1.25.zip",
+    "sha256": "62cbf69ee9f8a4c4ecec3991f773dcb2d042a3ccfc205ce6577037304d0219a7",
+    "bytes": 33940419,
     "mirrors": [
-     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.24.zip"
+     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.25.zip"
     ]
    },
-   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.24-release-notes.md",
-   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.24-install.html",
-   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.24/",
+   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.25-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.25-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.25/",
    "compat": {
     "comms_link": [
      1
