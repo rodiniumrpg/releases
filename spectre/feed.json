@@ -1,31 +1,31 @@
 {
  "format": 1,
- "serial": 27,
- "expires": "2027-01-21T21:56:53Z",
+ "serial": 28,
+ "expires": "2027-01-23T10:56:38Z",
  "product": "spectre",
  "channel": "stable",
- "generated_at": "2026-12-22T21:56:53Z",
- "latest": "1.1.22",
+ "generated_at": "2026-12-24T10:56:38Z",
+ "latest": "1.1.23",
  "releases": [
   {
-   "version": "1.1.22",
-   "name": "Spectre 1.1.22",
+   "version": "1.1.23",
+   "name": "Spectre 1.1.23",
    "test": false,
-   "commit": "027c728d3cf0e91a2a3706ac1b0c4be239e6940a",
-   "published_at": "2026-12-22T21:38:10Z",
-   "notes": "### Writing on a phone\n\nScroll through a long post or personal log while the keyboard is open. The editor keeps your place as you type, makes room for the writing bar when you rotate your phone and keeps pasted text in view. If you leave the editor before a paste finishes, the paste is cancelled.\n\n### Departments and crew\n\nThe public Departments page now groups companies, squadrons and other sub-departments under their parent. Open a department to see the crew of each unit. The Crew Manifest respects Command position order and keeps the Chief of the Boat behind the Commanding Officer, Executive Officer and Second Officer, even for a second assignment. Command defaults to red when you have not chosen a colour.\n\nTurn on Members have callsigns for a department to include all its sub-departments. Their edit pages link to the department that controls the setting. Turning it off also switches off the departments below it. This leaves existing character call signs in place.\n\n### Get extensions\n\nUse the Extensions filter or search by name alongside Looks and packs. Cards show what is installed and which extensions you need first.",
+   "commit": "d02df6e37d145958e034831a6dcdaf847e321ce9",
+   "published_at": "2026-12-24T10:56:38Z",
+   "notes": "### Crew and page layouts\n\nChoose Classic or Compact for the crew manifest. Compact keeps crew with their departments and lets you expand openings. Writers can follow the site's choice or choose a layout for themselves. The extension builder can create layouts for the manifest, biographies and episodes.\n\n### Dashboard and biographies\n\nThe Commanding Officer can open Edit current episode, Sim history and Page content management from Quick actions. With Crew Awards 1.0.7, the Commanding Officer can show a character's ribbons under their rank on the bio instead of in the side column.\n\n### Extension settings\n\nOpen Admin > Extensions > Settings to find the settings and management pages for installed extensions. You can manage sim awards from here if you have permission.\n\n### Shared NPCs on a post\n\nTwo or more writers can share one NPC on a post. Select + Add Shared NPC, pick the writers under Written by, and only the chosen writers are tagged for it. A writer is credited once they add words, and the post counts as a joint post once two of them have written, including posts a GM approves from Posts to approve. Publish anyway takes off only the writers who haven't written yet. Words per writer shows them as (writer 1), (writer 2).\n\n### Lists say their order\n\nLists of posts now show a small line saying what order they are in, and it follows the Sort choice. Posts Awaiting Your Tag lists the post you have waited on longest first.\n\n### Clearer buttons\n\nThe post form's buttons now read + Add One-Off Character and + Add Character / PNPC.\n\n### Find in menu\n\nFind in menu now also finds the tabs and settings inside pages. Type \"updates\" to see Extensions › Updates, or \"contributor\" to see Site settings › Writing › Top Contributors; the link opens that tab. A word typed as a plural also finds the singular, so \"updates\" finds Maintenance › Update too. You only see tabs and settings you can open.\n\n### One-off characters\n\nOne-off characters can no longer be turned into full characters. Characters already made from one-offs stay as they are, and their posts still link to them. A character made from a one-off that is still waiting for approval is approved or returned like any other, and the post keeps showing the one-off.\n\n### Deleting a member\n\nShared pictures, staff-created NPCs and other members' contributions stay with the sim. The update protects existing pictures still in use. It cannot recover files already deleted. The account and member deletion pages explain what is removed. A sole commanding officer must hand over command before leaving.\n\n### Imported looks on hosts without a storage link\n\nOn a host that would not let Spectre create the public storage link, an imported look now keeps its stylesheet and fonts. Until now its pictures showed but its styling did not.\n\n### Editing a post\n\nSaving a post's edit page with the title left empty now says the title is needed and keeps your text, instead of showing an error page.\n\n### Extensions that need a newer Spectre\n\nAdmin › Extensions › Get extensions now reads the Spectre version each extension needs from Rodinium Extensions, and says \"needs Spectre … or newer\" for one this site can't run yet, instead of offering it.\n\n### Undo email\n\nAfter an update is undone, the Commanding Officer's email that says how the undo went is sent again. Spectre loads everything it needs to queue that email before it puts the previous version's files back.\n\n### Security\n\nSpectre's Markdown library (league/commonmark) is updated from 2.10.12 to 2.11.1, which fixes a published security advisory (PKSA-pfdn-kcbw-n4m7).\n\n### For extension makers\n\n- Two new places an extension can add to: post.form.one_offs, inside the post form's one-off character box (+ Add One-Off Character), and post.cast.one_off, a picture for a one-off character in a post's cast (in place of the initials, or before the name in an imported page set).\n- The post form tells extension scripts when a one-off character is added or removed (the spectre:one-off event), and window.SpectreOneOffs.list() lists the one-offs on the form.\n- Extension scripts can add a one-off character with the box's own checks (SpectreOneOffs.add), and ask whether the box takes one now, who can be credited, what is typed in it, which post or autosaved draft the form saves to and when the box is ready (editable, writers, typed, postId, draft, wait). They can make the box's Add wait for an upload (hold). The events spectre:one-off-editable, spectre:one-off-typed and spectre:one-off-draft say when those change.\n- The post form's draft_post_id and one_offs_shown fields are documented for extensions to read on the server.\n- Extensions are told when a long post is split into parts as it is published (post.split), with Part 1 and every part.\n- A new place on a character's bio, directly under the rank, on both page sets (character.bio.under_rank). It is used only for characters with a rank.\n- A picture in an extension's own Media Library category can no longer be deleted while it is in use. The Media Library and Admin > Media say why.",
    "zip": {
-    "name": "spectre-1.1.22.zip",
-    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.22/spectre-1.1.22.zip",
-    "sha256": "b044611762e124514ae94de30ac68fa15f627650361f5748f5e86cd2928193a9",
-    "bytes": 32797646,
+    "name": "spectre-1.1.23.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.23/spectre-1.1.23.zip",
+    "sha256": "f0aea4db1b0441c613b5ced5c36f2176c623ccb494e443f2895872bae12d865d",
+    "bytes": 34019800,
     "mirrors": [
-     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.22.zip"
+     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.23.zip"
     ]
    },
-   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.22-release-notes.md",
-   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.22-install.html",
-   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.22/",
+   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.23-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.23-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.23/",
    "compat": {
     "comms_link": [
      1
