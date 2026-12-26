@@ -1,31 +1,31 @@
 {
  "format": 1,
- "serial": 30,
- "expires": "2027-01-23T23:24:39Z",
+ "serial": 31,
+ "expires": "2027-01-25T08:54:39Z",
  "product": "spectre",
  "channel": "stable",
- "generated_at": "2026-12-24T23:24:39Z",
- "latest": "1.1.25",
+ "generated_at": "2026-12-26T08:54:39Z",
+ "latest": "1.1.26",
  "releases": [
   {
-   "version": "1.1.25",
-   "name": "Spectre 1.1.25",
+   "version": "1.1.26",
+   "name": "Spectre 1.1.26",
    "test": false,
-   "commit": "f0e398cd88e503ddfe85bda1d54edaccc11d5372",
-   "published_at": "2026-12-24T23:24:39Z",
-   "notes": "### Extension settings\n\n- Choosing another extension in the list, one of its tabs, or another extension in the drop-down on a phone now keeps your place on the page. It no longer jumps back to the top.\n- The list shows only extensions that have something to set or manage, so the \"Hide extensions with nothing to set\" tick is gone. The others are still under Admin > Extensions > Installed extensions.\n\n### Extension updates in one place\n\n- Extension updates are now under Admin > Extensions > Updates, above the theme and genre pack updates. Admin > Maintenance > Update says how many are waiting and links there, and still warns about extensions a coming Spectre version would stop.\n- **Update all** updates every waiting extension in one go. A breaking update or community code still needs its own tick, so Update all leaves those for their own Update button. Each update is checked like an install and keeps the extension's switch and data.\n- Extensions install and update one at a time, and wait while a Spectre update is open.",
+   "commit": "99dd3d63bd098975d3a201bab278d427ae76b959",
+   "published_at": "2026-12-26T08:54:39Z",
+   "notes": "### Pictures for one-off characters\n\n- A one-off character can now have a picture, without any extension. In + Add One-Off Character, upload one or choose one used before; it shows beside the name in the post's cast.\n- Type a name that has had a picture in a public post and Spectre suggests it. It is never picked for you, and using a picture again does not link the characters or their writers.\n- The picture stays on the post and is kept in the Media Library under Temporary NPCs. A picture a post uses can't be deleted. Staff who may delete any upload can hide one from the picker; posts that use it keep it.\n- If you use the Single-use NPC pool extension, update it to 1.1.0 as well. Its pictures, and the ones you hid, move into Spectre by themselves.\n\n### Chain of Command\n\n- A Second Officer now stands beside the Executive Officer when that is their second position too, with both positions shown, and is no longer repeated under Senior Staff.\n- The order of Senior Staff can be changed on the page itself: press **Change the order**, move the cards and save. It needs the Manage departments permission and leaves the crew manifest as it is.\n- A player-NPC who holds a department's top position now shows under Senior Staff.\n\n### Your own extensions\n\n- An unsigned extension is no longer switched off when someone opens one of its pages that is not there or not theirs to see. They get the usual \"not found\" or \"not allowed\" page. A page that really fails still switches it off and tells the head GM.\n\n### Post pages\n\n- Featuring now lists the most senior character first on sims that number their ranks separately in each rank group, too: the rank groups' own order decides, then the rank's place in its group. Spectre tells by the Commanding Officer's own rank being at the top of the first group. With no Commanding Officer it goes by the Executive Officer, then the Second Officer, then the department heads. The captain no longer comes last there.\n- Between characters of the same rank, the Commanding Officer, Executive Officer and Second Officer come first, then department chiefs.\n\n### Quick actions\n\n- **Customize** on the dashboard now shows one set of tiles instead of an order list and a separate tick list. Click a tile to pick it or take it off. The ones you picked come first, numbered, and you drag them or use their arrows to set the order.",
    "zip": {
-    "name": "spectre-1.1.25.zip",
-    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.25/spectre-1.1.25.zip",
-    "sha256": "62cbf69ee9f8a4c4ecec3991f773dcb2d042a3ccfc205ce6577037304d0219a7",
-    "bytes": 33940419,
+    "name": "spectre-1.1.26.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.26/spectre-1.1.26.zip",
+    "sha256": "e5c400038d97fe68c3daf69a63697b8f9f8d978bc843f0e94277ea9063388a81",
+    "bytes": 33968298,
     "mirrors": [
-     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.25.zip"
+     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.26.zip"
     ]
    },
-   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.25-release-notes.md",
-   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.25-install.html",
-   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.25/",
+   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.26-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.26-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.26/",
    "compat": {
     "comms_link": [
      1
