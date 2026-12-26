@@ -1,31 +1,31 @@
 {
  "format": 1,
- "serial": 31,
- "expires": "2027-01-25T08:54:39Z",
+ "serial": 32,
+ "expires": "2027-01-25T22:05:15Z",
  "product": "spectre",
  "channel": "stable",
- "generated_at": "2026-12-26T08:54:39Z",
- "latest": "1.1.26",
+ "generated_at": "2026-12-26T22:05:15Z",
+ "latest": "1.1.27",
  "releases": [
   {
-   "version": "1.1.26",
-   "name": "Spectre 1.1.26",
+   "version": "1.1.27",
+   "name": "Spectre 1.1.27",
    "test": false,
-   "commit": "99dd3d63bd098975d3a201bab278d427ae76b959",
-   "published_at": "2026-12-26T08:54:39Z",
-   "notes": "### Pictures for one-off characters\n\n- A one-off character can now have a picture, without any extension. In + Add One-Off Character, upload one or choose one used before; it shows beside the name in the post's cast.\n- Type a name that has had a picture in a public post and Spectre suggests it. It is never picked for you, and using a picture again does not link the characters or their writers.\n- The picture stays on the post and is kept in the Media Library under Temporary NPCs. A picture a post uses can't be deleted. Staff who may delete any upload can hide one from the picker; posts that use it keep it.\n- If you use the Single-use NPC pool extension, update it to 1.1.0 as well. Its pictures, and the ones you hid, move into Spectre by themselves.\n\n### Chain of Command\n\n- A Second Officer now stands beside the Executive Officer when that is their second position too, with both positions shown, and is no longer repeated under Senior Staff.\n- The order of Senior Staff can be changed on the page itself: press **Change the order**, move the cards and save. It needs the Manage departments permission and leaves the crew manifest as it is.\n- A player-NPC who holds a department's top position now shows under Senior Staff.\n\n### Your own extensions\n\n- An unsigned extension is no longer switched off when someone opens one of its pages that is not there or not theirs to see. They get the usual \"not found\" or \"not allowed\" page. A page that really fails still switches it off and tells the head GM.\n\n### Post pages\n\n- Featuring now lists the most senior character first on sims that number their ranks separately in each rank group, too: the rank groups' own order decides, then the rank's place in its group. Spectre tells by the Commanding Officer's own rank being at the top of the first group. With no Commanding Officer it goes by the Executive Officer, then the Second Officer, then the department heads. The captain no longer comes last there.\n- Between characters of the same rank, the Commanding Officer, Executive Officer and Second Officer come first, then department chiefs.\n\n### Quick actions\n\n- **Customize** on the dashboard now shows one set of tiles instead of an order list and a separate tick list. Click a tile to pick it or take it off. The ones you picked come first, numbered, and you drag them or use their arrows to set the order.",
+   "commit": "64dc8d5c8de026fc504bb461c6beb311bbeb6f4f",
+   "published_at": "2026-12-26T22:05:15Z",
+   "notes": "### Chain of Command\n\n- The cards are bigger, all the same size and evenly spaced, whatever the length of a department's name, and the page is centered. On a phone they stand two to a row.\n\n### Sims brought over from another platform\n\n- A post that had no date on the old site no longer shows a Mission Day. It used to copy the day of the post published before it. The same goes for a Story Date filled in from that day, and for a post that only says \"the next day\" after one with no date. A Game Master can still give it one.\n- Those posts now keep their publishing order, after the latest day the story had reached. One early date no longer pulls later posts to the front of an episode, unless the days before it were set by hand. After a date far ahead of the story, all later undated posts now follow it; a Game Master can place them by hand.\n- Sims already brought over are put right once, when you install this update. Posts a Game Master placed by hand stay where they are.\n- Rank management lists imported ranks in their own groups. They were folded away under \"Ranks of other factions\", and the groups said 0 ranks.\n- The Dashboard now says who \"Send again\" emails: only members who haven't set a password yet. They get a new link and the old one stops working.\n\n### The sim as an app\n\n- When a sim's emblem or name changes, Android phones that already have the app can find the new icon more reliably. The phone decides when to change it, often after the app is closed and the phone is on Wi-Fi and charging. On an iPhone, delete the app and add it again.\n\n### Quick actions\n\n- **Customize** now lists every shortcut in the one set of tiles. Edit current episode, Sim History and Page Content Management were in a separate row that could not be changed. A Commanding Officer can now pick them, take them off and move them like the others.\n- Pick as many shortcuts as you like; the limit of four is gone. Your dashboard keeps the shortcuts it shows today until you change them.\n\n### Security\n\nSpectre's date library (nesbot/carbon) is updated from 3.15.2 to 3.17.0, which fixes two published security advisories (PKSA-b3p7-s4gx-q5h5 and PKSA-nd2j-dhbc-377c).",
    "zip": {
-    "name": "spectre-1.1.26.zip",
-    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.26/spectre-1.1.26.zip",
-    "sha256": "e5c400038d97fe68c3daf69a63697b8f9f8d978bc843f0e94277ea9063388a81",
-    "bytes": 33968298,
+    "name": "spectre-1.1.27.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.27/spectre-1.1.27.zip",
+    "sha256": "0bde1a4a68237e910c5aafc3b26cbeb6aefd69a15245e79fc7fd16831c69f459",
+    "bytes": 33976647,
     "mirrors": [
-     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.26.zip"
+     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.27.zip"
     ]
    },
-   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.26-release-notes.md",
-   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.26-install.html",
-   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.26/",
+   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.27-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.27-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.27/",
    "compat": {
     "comms_link": [
      1
