@@ -1,31 +1,31 @@
 {
  "format": 1,
- "serial": 33,
- "expires": "2027-01-26T11:01:18Z",
+ "serial": 34,
+ "expires": "2027-01-26T20:45:58Z",
  "product": "spectre",
  "channel": "stable",
- "generated_at": "2026-12-27T11:01:18Z",
- "latest": "1.1.28",
+ "generated_at": "2026-12-27T20:45:58Z",
+ "latest": "1.1.29",
  "releases": [
   {
-   "version": "1.1.28",
-   "name": "Spectre 1.1.28",
+   "version": "1.1.29",
+   "name": "Spectre 1.1.29",
    "test": false,
-   "commit": "315454c6dad612a74ac1b3fb8232302856fda32f",
-   "published_at": "2026-12-27T11:01:18Z",
-   "notes": "### Setting up a new sim\n\n- Setup makes its tables a few at a time and shows how far it is. If your host cuts it off, it carries on where it stopped.\n- Only one setup can run at a time. A second window waits for the first.\n- An unfinished setup can be cleared and started again. The page lists the tables first, and it is never offered once anyone has an account.\n- When the database refuses something, the page gives a short reason and what to do. The full message is in the log.\n- Importing with your old site's database login now suggests its year, date, name and registry, as the export way does.\n\n### Bringing your old site over\n\nThese need Site import 1.0.12, which Spectre fetches by itself when you start an import.\n\n- **Before you start:** the import asks how old people must be to join, and which time zone your sim runs on when the old site's isn't certain. If you import again, it asks whether it is the same old site, so nothing comes in twice.\n- **Story and pages:** your background story and credits come over as wiki pages. News, rules and episode pages keep their old layout, and links keep their addresses. Wiki pages that were limited to some roles stay limited, and the report lists them.\n- **Settings:** the report offers your old posting rule, contact email and sender name. Your old welcome text is at the top of the front page and in Settings. Menu links to other websites come over.\n- **Episodes:** old episode notes are on the episode's edit page, ready to use. Seasons and decks keep their order.\n- **Crew:** long bio answers are kept whole, and bios keep your old form's sections and order. Second positions remember their department. Past leave and departures are on the timelines. The old main crew list takes the place of the starter one.\n- **Members:** email choices carry over, and so do time zones with daylight saving. An old role your sim made itself can keep a role of its own here.\n- **Applications:** old applications count in reports. Approving one also approves its character.\n- **Pictures:** more old pictures are found and copied. Missing ones can be retried or ignored all at once.\n- **After the import:** each step can be skipped or marked as fine. You can say a former player wrote something, and the printable report lists what is left to do.\n- **If an import stops:** progress pages say why and have a button to carry on. A stopped import can be taken out again, except for anything used since. An unused import is put away after seven days, and the Dashboard shows the date.\n- **Old site backup:** it carries on where it stopped, tries busy files again later and names any file it had to leave out. The finished backup stays until the date shown.\n\nIf you have already imported, **Kept from your old site** offers the Commanding Officer a button to restore bio answers that were cut short. The import report has one that limits wiki pages to staff when only some roles could read them on the old site.\n\n### Crew and timelines\n\n- Chain of Command no longer lists visitors under Senior Staff. A visitor is someone whose department is on a crew manifest other than the main one.\n- Two departments with the same name on different manifests are told apart by their positions.\n- The Departments page shows what each position does, when a description has been written.\n- Timelines put events in the order they happened, and service records read more styles of ship names, ranks and dates.\n- Rank short names can be up to 50 characters.\n\n### Links to an old address\n\n- When an imported sim's texts link to an address it had even earlier, those links can be updated too.\n\n### Fixes\n\n- A season picture whose file name has an apostrophe no longer breaks its fallback picture.",
+   "commit": "067613f670bbde8e363ed5d99d138e2a303d6724",
+   "published_at": "2026-12-27T20:45:58Z",
+   "notes": "### Look\n\n- The Emblem size setting works in every header. Medium and Large make the emblem bigger in Theme Studio and Classic themes too, a little less on phones. Small stays as it was.",
    "zip": {
-    "name": "spectre-1.1.28.zip",
-    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.28/spectre-1.1.28.zip",
-    "sha256": "3fbb836fb91e64a65dd834d8efa49c01f18387bbbc43ff7f8a4d3416e5b487fe",
-    "bytes": 34024563,
+    "name": "spectre-1.1.29.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.29/spectre-1.1.29.zip",
+    "sha256": "79248d59bb480081f80e35711edbe6086be2fdfcffb032a04c3d72860776a38f",
+    "bytes": 34025104,
     "mirrors": [
-     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.28.zip"
+     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.29.zip"
     ]
    },
-   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.28-release-notes.md",
-   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.28-install.html",
-   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.28/",
+   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.29-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.29-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.29/",
    "compat": {
     "comms_link": [
      1
