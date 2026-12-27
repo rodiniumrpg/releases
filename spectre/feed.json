@@ -1,31 +1,31 @@
 {
  "format": 1,
- "serial": 32,
- "expires": "2027-01-25T22:05:15Z",
+ "serial": 33,
+ "expires": "2027-01-26T11:01:18Z",
  "product": "spectre",
  "channel": "stable",
- "generated_at": "2026-12-26T22:05:15Z",
- "latest": "1.1.27",
+ "generated_at": "2026-12-27T11:01:18Z",
+ "latest": "1.1.28",
  "releases": [
   {
-   "version": "1.1.27",
-   "name": "Spectre 1.1.27",
+   "version": "1.1.28",
+   "name": "Spectre 1.1.28",
    "test": false,
-   "commit": "64dc8d5c8de026fc504bb461c6beb311bbeb6f4f",
-   "published_at": "2026-12-26T22:05:15Z",
-   "notes": "### Chain of Command\n\n- The cards are bigger, all the same size and evenly spaced, whatever the length of a department's name, and the page is centered. On a phone they stand two to a row.\n\n### Sims brought over from another platform\n\n- A post that had no date on the old site no longer shows a Mission Day. It used to copy the day of the post published before it. The same goes for a Story Date filled in from that day, and for a post that only says \"the next day\" after one with no date. A Game Master can still give it one.\n- Those posts now keep their publishing order, after the latest day the story had reached. One early date no longer pulls later posts to the front of an episode, unless the days before it were set by hand. After a date far ahead of the story, all later undated posts now follow it; a Game Master can place them by hand.\n- Sims already brought over are put right once, when you install this update. Posts a Game Master placed by hand stay where they are.\n- Rank management lists imported ranks in their own groups. They were folded away under \"Ranks of other factions\", and the groups said 0 ranks.\n- The Dashboard now says who \"Send again\" emails: only members who haven't set a password yet. They get a new link and the old one stops working.\n\n### The sim as an app\n\n- When a sim's emblem or name changes, Android phones that already have the app can find the new icon more reliably. The phone decides when to change it, often after the app is closed and the phone is on Wi-Fi and charging. On an iPhone, delete the app and add it again.\n\n### Quick actions\n\n- **Customize** now lists every shortcut in the one set of tiles. Edit current episode, Sim History and Page Content Management were in a separate row that could not be changed. A Commanding Officer can now pick them, take them off and move them like the others.\n- Pick as many shortcuts as you like; the limit of four is gone. Your dashboard keeps the shortcuts it shows today until you change them.\n\n### Security\n\nSpectre's date library (nesbot/carbon) is updated from 3.15.2 to 3.17.0, which fixes two published security advisories (PKSA-b3p7-s4gx-q5h5 and PKSA-nd2j-dhbc-377c).",
+   "commit": "315454c6dad612a74ac1b3fb8232302856fda32f",
+   "published_at": "2026-12-27T11:01:18Z",
+   "notes": "### Setting up a new sim\n\n- Setup makes its tables a few at a time and shows how far it is. If your host cuts it off, it carries on where it stopped.\n- Only one setup can run at a time. A second window waits for the first.\n- An unfinished setup can be cleared and started again. The page lists the tables first, and it is never offered once anyone has an account.\n- When the database refuses something, the page gives a short reason and what to do. The full message is in the log.\n- Importing with your old site's database login now suggests its year, date, name and registry, as the export way does.\n\n### Bringing your old site over\n\nThese need Site import 1.0.12, which Spectre fetches by itself when you start an import.\n\n- **Before you start:** the import asks how old people must be to join, and which time zone your sim runs on when the old site's isn't certain. If you import again, it asks whether it is the same old site, so nothing comes in twice.\n- **Story and pages:** your background story and credits come over as wiki pages. News, rules and episode pages keep their old layout, and links keep their addresses. Wiki pages that were limited to some roles stay limited, and the report lists them.\n- **Settings:** the report offers your old posting rule, contact email and sender name. Your old welcome text is at the top of the front page and in Settings. Menu links to other websites come over.\n- **Episodes:** old episode notes are on the episode's edit page, ready to use. Seasons and decks keep their order.\n- **Crew:** long bio answers are kept whole, and bios keep your old form's sections and order. Second positions remember their department. Past leave and departures are on the timelines. The old main crew list takes the place of the starter one.\n- **Members:** email choices carry over, and so do time zones with daylight saving. An old role your sim made itself can keep a role of its own here.\n- **Applications:** old applications count in reports. Approving one also approves its character.\n- **Pictures:** more old pictures are found and copied. Missing ones can be retried or ignored all at once.\n- **After the import:** each step can be skipped or marked as fine. You can say a former player wrote something, and the printable report lists what is left to do.\n- **If an import stops:** progress pages say why and have a button to carry on. A stopped import can be taken out again, except for anything used since. An unused import is put away after seven days, and the Dashboard shows the date.\n- **Old site backup:** it carries on where it stopped, tries busy files again later and names any file it had to leave out. The finished backup stays until the date shown.\n\nIf you have already imported, **Kept from your old site** offers the Commanding Officer a button to restore bio answers that were cut short. The import report has one that limits wiki pages to staff when only some roles could read them on the old site.\n\n### Crew and timelines\n\n- Chain of Command no longer lists visitors under Senior Staff. A visitor is someone whose department is on a crew manifest other than the main one.\n- Two departments with the same name on different manifests are told apart by their positions.\n- The Departments page shows what each position does, when a description has been written.\n- Timelines put events in the order they happened, and service records read more styles of ship names, ranks and dates.\n- Rank short names can be up to 50 characters.\n\n### Links to an old address\n\n- When an imported sim's texts link to an address it had even earlier, those links can be updated too.\n\n### Fixes\n\n- A season picture whose file name has an apostrophe no longer breaks its fallback picture.",
    "zip": {
-    "name": "spectre-1.1.27.zip",
-    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.27/spectre-1.1.27.zip",
-    "sha256": "0bde1a4a68237e910c5aafc3b26cbeb6aefd69a15245e79fc7fd16831c69f459",
-    "bytes": 33976647,
+    "name": "spectre-1.1.28.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.28/spectre-1.1.28.zip",
+    "sha256": "3fbb836fb91e64a65dd834d8efa49c01f18387bbbc43ff7f8a4d3416e5b487fe",
+    "bytes": 34024563,
     "mirrors": [
-     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.27.zip"
+     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.28.zip"
     ]
    },
-   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.27-release-notes.md",
-   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.27-install.html",
-   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.27/",
+   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.28-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.28-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.28/",
    "compat": {
     "comms_link": [
      1
