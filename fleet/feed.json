@@ -1,12 +1,38 @@
 {
  "format": 1,
- "serial": 16,
- "expires": "2027-01-20T10:03:06Z",
+ "serial": 17,
+ "expires": "2027-01-27T23:45:00Z",
  "product": "spectre-fleet",
  "channel": "stable",
- "generated_at": "2026-12-21T10:03:06Z",
- "latest": "1.1.8",
+ "generated_at": "2026-12-28T23:45:00Z",
+ "latest": "1.1.9",
  "releases": [
+  {
+   "version": "1.1.9",
+   "name": "Constellation 1.1.9",
+   "test": false,
+   "commit": "58115fb3d1f4f5556606aa0734fe47c4273b537a",
+   "published_at": "2026-12-28T23:38:58Z",
+   "notes": "# Constellation 1.1.9\n\nSims have a new card style, **Emblem and banner**: one wide card with the sim's emblem on the left, an edge in the emblem's colour and the banner across the rest, with the sim's name over it. The whole card opens the sim's site. Status, class, story year, latest posts, open positions and the ship page stay with it.\n\nNew fleets start with this style. An existing fleet keeps its look until you choose **Emblem and banner** under **Appearance > Front page > Our sims > Style**. The Sim Spotlight uses the same card. A sim without both an emblem and a banner keeps its usual card.\n\nIf a banner already has the sim's name on it, open the sim on the roster and tick **Hide the name on the card** under **Card picture**. Screen readers still read the name.\n\nThis version also updates the libraries Constellation comes with.\n\nFleet owners can install this update from **Panel > Maintenance > Updates**.\n",
+   "download": {
+    "name": "constellation-1.1.9.zip",
+    "url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.9.zip",
+    "sha256": "a72e03e644c40d93cfc2e37b10aa5e0e5c2357592e6daebb437056dc79299636",
+    "bytes": 14137300
+   },
+   "notes_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.9-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/fleet/constellation-1.1.9-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/fleet/1.1.9/",
+   "compat": {
+    "fleet_link": [
+     1
+    ],
+    "comms_link": [
+     1
+    ],
+    "needs_spectre_package": ">=1.0.0"
+   }
+  },
   {
    "version": "1.1.8",
    "name": "Constellation 1.1.8",
