@@ -1,31 +1,31 @@
 {
  "format": 1,
- "serial": 34,
- "expires": "2027-01-26T20:45:58Z",
+ "serial": 35,
+ "expires": "2027-01-27T10:25:17Z",
  "product": "spectre",
  "channel": "stable",
- "generated_at": "2026-12-27T20:45:58Z",
- "latest": "1.1.29",
+ "generated_at": "2026-12-28T10:25:17Z",
+ "latest": "1.1.30",
  "releases": [
   {
-   "version": "1.1.29",
-   "name": "Spectre 1.1.29",
+   "version": "1.1.30",
+   "name": "Spectre 1.1.30",
    "test": false,
-   "commit": "067613f670bbde8e363ed5d99d138e2a303d6724",
-   "published_at": "2026-12-27T20:45:58Z",
-   "notes": "### Look\n\n- The Emblem size setting works in every header. Medium and Large make the emblem bigger in Theme Studio and Classic themes too, a little less on phones. Small stays as it was.",
+   "commit": "95dc13b286ea1a04940fbf15572576fcf6f042a4",
+   "published_at": "2026-12-28T10:25:17Z",
+   "notes": "### Writing and pages\n\n- Line breaks show as they were typed in news, personal logs, rules, wiki pages, episode and season texts, the join and front pages, comments, short history notes, bios and the emails that carry them. Text with its own paragraphs or formatting looks the same as before. Nothing saved was changed.\n- The editors on the page show those line breaks too, and text you don't edit stays exactly as it was saved.\n\n### Crew\n\n- Someone whose position is First Officer has the Executive Officer's place in the chain of command.\n\n### Admin\n\n- The side menu has room at its end, so Visitor view never covers the last item.",
    "zip": {
-    "name": "spectre-1.1.29.zip",
-    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.29/spectre-1.1.29.zip",
-    "sha256": "79248d59bb480081f80e35711edbe6086be2fdfcffb032a04c3d72860776a38f",
-    "bytes": 34025104,
+    "name": "spectre-1.1.30.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.30/spectre-1.1.30.zip",
+    "sha256": "cd4302ebb4786fb29aa7652b1f3027e128f6b243fe241f626a29ea8cd7af60f5",
+    "bytes": 34027819,
     "mirrors": [
-     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.29.zip"
+     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.30.zip"
     ]
    },
-   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.29-release-notes.md",
-   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.29-install.html",
-   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.29/",
+   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.30-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.30-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.30/",
    "compat": {
     "comms_link": [
      1
