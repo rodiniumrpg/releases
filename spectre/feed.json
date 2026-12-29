@@ -1,31 +1,31 @@
 {
  "format": 1,
- "serial": 35,
- "expires": "2027-01-27T10:25:17Z",
+ "serial": 36,
+ "expires": "2027-01-28T08:16:10Z",
  "product": "spectre",
  "channel": "stable",
- "generated_at": "2026-12-28T10:25:17Z",
- "latest": "1.1.30",
+ "generated_at": "2026-12-29T08:16:10Z",
+ "latest": "1.1.31",
  "releases": [
   {
-   "version": "1.1.30",
-   "name": "Spectre 1.1.30",
+   "version": "1.1.31",
+   "name": "Spectre 1.1.31",
    "test": false,
-   "commit": "95dc13b286ea1a04940fbf15572576fcf6f042a4",
-   "published_at": "2026-12-28T10:25:17Z",
-   "notes": "### Writing and pages\n\n- Line breaks show as they were typed in news, personal logs, rules, wiki pages, episode and season texts, the join and front pages, comments, short history notes, bios and the emails that carry them. Text with its own paragraphs or formatting looks the same as before. Nothing saved was changed.\n- The editors on the page show those line breaks too, and text you don't edit stays exactly as it was saved.\n\n### Crew\n\n- Someone whose position is First Officer has the Executive Officer's place in the chain of command.\n\n### Admin\n\n- The side menu has room at its end, so Visitor view never covers the last item.",
+   "commit": "79f7af3e92f5b9a9710e573b9051ec7f68099189",
+   "published_at": "2026-12-29T08:16:10Z",
+   "notes": "### Wiki\n\n- Role permissions has \"Publish own wiki pages\". Tick it for a role and its members can publish the wiki pages they wrote. It is off until you tick it, except for roles with Wiki management, which can publish any page as before.\n- A writer whose page is saved as a hidden draft can open it, read its history and go on editing it. The page says it isn't published yet and who can publish it. Before, they got a \"not found\" page.\n\n### Writing on a phone\n\n- The writing buttons no longer float over your text. The formatting buttons sit at the top of the writing box, and the word count, Save and Publish sit under it. More of your writing shows while you type, and Save and Publish are out of the way when you scroll. This is for posts and personal logs.\n\n### Security\n\n- Three libraries that come with Spectre are updated with their security fixes.",
    "zip": {
-    "name": "spectre-1.1.30.zip",
-    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.30/spectre-1.1.30.zip",
-    "sha256": "cd4302ebb4786fb29aa7652b1f3027e128f6b243fe241f626a29ea8cd7af60f5",
-    "bytes": 34027819,
+    "name": "spectre-1.1.31.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.31/spectre-1.1.31.zip",
+    "sha256": "995cf5005006570703224df59bc8a27d028f3d763f5d7462fedb20243306fab1",
+    "bytes": 34048080,
     "mirrors": [
-     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.30.zip"
+     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.31.zip"
     ]
    },
-   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.30-release-notes.md",
-   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.30-install.html",
-   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.30/",
+   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.31-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.31-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.31/",
    "compat": {
     "comms_link": [
      1
