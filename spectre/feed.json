@@ -1,31 +1,31 @@
 {
  "format": 1,
- "serial": 36,
- "expires": "2027-01-28T08:16:10Z",
+ "serial": 37,
+ "expires": "2027-01-29T02:01:36Z",
  "product": "spectre",
  "channel": "stable",
- "generated_at": "2026-12-29T08:16:10Z",
- "latest": "1.1.31",
+ "generated_at": "2026-12-30T02:01:36Z",
+ "latest": "1.1.32",
  "releases": [
   {
-   "version": "1.1.31",
-   "name": "Spectre 1.1.31",
+   "version": "1.1.32",
+   "name": "Spectre 1.1.32",
    "test": false,
-   "commit": "79f7af3e92f5b9a9710e573b9051ec7f68099189",
-   "published_at": "2026-12-29T08:16:10Z",
-   "notes": "### Wiki\n\n- Role permissions has \"Publish own wiki pages\". Tick it for a role and its members can publish the wiki pages they wrote. It is off until you tick it, except for roles with Wiki management, which can publish any page as before.\n- A writer whose page is saved as a hidden draft can open it, read its history and go on editing it. The page says it isn't published yet and who can publish it. Before, they got a \"not found\" page.\n\n### Writing on a phone\n\n- The writing buttons no longer float over your text. The formatting buttons sit at the top of the writing box, and the word count, Save and Publish sit under it. More of your writing shows while you type, and Save and Publish are out of the way when you scroll. This is for posts and personal logs.\n\n### Security\n\n- Three libraries that come with Spectre are updated with their security fixes.",
+   "commit": "7457036a1841b8dd5a65ca7c4bb9ff33b1f02442",
+   "published_at": "2026-12-30T02:01:36Z",
+   "notes": "### Wiki\n\n- Writers can submit a wiki page for approval. A writer whose role may create wiki pages but not publish them has a \"Submit for approval\" button when making a page, when editing it and on the page itself.\n- Changes to a published page are submitted for approval too, unless the writer may publish that page. The page stays as it is until a Game Master publishes the changes. They see what was taken out and put in, and which page settings change.\n- \"Wiki pages to approve\" lists every submitted page and change, for Game Masters who manage the wiki. It is under Waiting for you in the admin menu and on the Dashboard, with the number waiting. Read a page, then approve and publish it, or send it back with a reason. If the writer saved a newer version while you were reading, you are asked to look again first.\n- The Commanding Officer and Executive Officer are told when a page or a change is submitted. The writer is told when it is published or sent back. Both follow each member's Notification settings.\n- My drafts lists your wiki pages that are not published yet, and your changes that are waiting or were sent back.\n- Role permissions says under \"Publish own wiki pages\" what happens when it is unticked.\n\n### Story planning\n\n- \"Duplicate episode\" is a button named \"Copy this episode\". It makes a new draft from an episode's plan, as before.",
    "zip": {
-    "name": "spectre-1.1.31.zip",
-    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.31/spectre-1.1.31.zip",
-    "sha256": "995cf5005006570703224df59bc8a27d028f3d763f5d7462fedb20243306fab1",
-    "bytes": 34048080,
+    "name": "spectre-1.1.32.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.32/spectre-1.1.32.zip",
+    "sha256": "b79317cebad6801d9a6fa765cfdb88dde5b37a36906c0cc1c876d9392091d1e7",
+    "bytes": 34071627,
     "mirrors": [
-     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.31.zip"
+     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.32.zip"
     ]
    },
-   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.31-release-notes.md",
-   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.31-install.html",
-   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.31/",
+   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.32-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.32-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.32/",
    "compat": {
     "comms_link": [
      1
