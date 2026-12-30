@@ -1,31 +1,31 @@
 {
  "format": 1,
- "serial": 37,
- "expires": "2027-01-29T02:01:36Z",
+ "serial": 38,
+ "expires": "2027-01-29T07:13:08Z",
  "product": "spectre",
  "channel": "stable",
- "generated_at": "2026-12-30T02:01:36Z",
- "latest": "1.1.32",
+ "generated_at": "2026-12-30T07:13:08Z",
+ "latest": "1.1.33",
  "releases": [
   {
-   "version": "1.1.32",
-   "name": "Spectre 1.1.32",
+   "version": "1.1.33",
+   "name": "Spectre 1.1.33",
    "test": false,
-   "commit": "7457036a1841b8dd5a65ca7c4bb9ff33b1f02442",
-   "published_at": "2026-12-30T02:01:36Z",
-   "notes": "### Wiki\n\n- Writers can submit a wiki page for approval. A writer whose role may create wiki pages but not publish them has a \"Submit for approval\" button when making a page, when editing it and on the page itself.\n- Changes to a published page are submitted for approval too, unless the writer may publish that page. The page stays as it is until a Game Master publishes the changes. They see what was taken out and put in, and which page settings change.\n- \"Wiki pages to approve\" lists every submitted page and change, for Game Masters who manage the wiki. It is under Waiting for you in the admin menu and on the Dashboard, with the number waiting. Read a page, then approve and publish it, or send it back with a reason. If the writer saved a newer version while you were reading, you are asked to look again first.\n- The Commanding Officer and Executive Officer are told when a page or a change is submitted. The writer is told when it is published or sent back. Both follow each member's Notification settings.\n- My drafts lists your wiki pages that are not published yet, and your changes that are waiting or were sent back.\n- Role permissions says under \"Publish own wiki pages\" what happens when it is unticked.\n\n### Story planning\n\n- \"Duplicate episode\" is a button named \"Copy this episode\". It makes a new draft from an episode's plan, as before.",
+   "commit": "b9fff943fcdc570eeec050b6372a34e7fe306dc8",
+   "published_at": "2026-12-30T07:13:08Z",
+   "notes": "### Find in menu\n\n- The results are one short list instead of a stack of menu buttons. Where each result is, such as \"Site settings › Appearance\", is written once above it, and the words you typed are marked.\n- A section stands for the settings in it. Type \"banner\" and you get one link, to the \"Banner and emblem\" section, instead of a link for each setting in it. A setting has its own link when it is the only one found in its section, or when you type its exact name: \"emblem\" goes straight to Emblem.\n- The same list shows on a phone and in the top bar's Find in menu.\n\n### Quick starts\n\n- There is a one-page quick start for new writers and one for new Game Masters. The welcome tour links the writers' one at its end, and so does the email that tells someone their application was accepted. The Setup Assistant links the Game Masters' one when setup is done. Help links both.\n\n### Wiki\n\n- A page only opens for editing for people who can read it. The same goes for its preview, its earlier versions and its other tools, for hidden pages and for pages that only Game Masters can see.\n\n### Updates\n\n- \"Check now\" works on the first click. If an automatic check is already running, it waits for that one to finish and then looks for updates itself.",
    "zip": {
-    "name": "spectre-1.1.32.zip",
-    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.32/spectre-1.1.32.zip",
-    "sha256": "b79317cebad6801d9a6fa765cfdb88dde5b37a36906c0cc1c876d9392091d1e7",
-    "bytes": 34071627,
+    "name": "spectre-1.1.33.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.33/spectre-1.1.33.zip",
+    "sha256": "db4c7190462f70db5b74d346220a349fa8a140d63b11860cfdbc2022f509d826",
+    "bytes": 34074189,
     "mirrors": [
-     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.32.zip"
+     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.33.zip"
     ]
    },
-   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.32-release-notes.md",
-   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.32-install.html",
-   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.32/",
+   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.33-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.33-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.33/",
    "compat": {
     "comms_link": [
      1
