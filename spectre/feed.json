@@ -1,31 +1,31 @@
 {
  "format": 1,
- "serial": 38,
- "expires": "2027-01-29T07:13:08Z",
+ "serial": 39,
+ "expires": "2027-01-30T02:28:20Z",
  "product": "spectre",
  "channel": "stable",
- "generated_at": "2026-12-30T07:13:08Z",
- "latest": "1.1.33",
+ "generated_at": "2026-12-31T02:28:20Z",
+ "latest": "1.1.34",
  "releases": [
   {
-   "version": "1.1.33",
-   "name": "Spectre 1.1.33",
+   "version": "1.1.34",
+   "name": "Spectre 1.1.34",
    "test": false,
-   "commit": "b9fff943fcdc570eeec050b6372a34e7fe306dc8",
-   "published_at": "2026-12-30T07:13:08Z",
-   "notes": "### Find in menu\n\n- The results are one short list instead of a stack of menu buttons. Where each result is, such as \"Site settings › Appearance\", is written once above it, and the words you typed are marked.\n- A section stands for the settings in it. Type \"banner\" and you get one link, to the \"Banner and emblem\" section, instead of a link for each setting in it. A setting has its own link when it is the only one found in its section, or when you type its exact name: \"emblem\" goes straight to Emblem.\n- The same list shows on a phone and in the top bar's Find in menu.\n\n### Quick starts\n\n- There is a one-page quick start for new writers and one for new Game Masters. The welcome tour links the writers' one at its end, and so does the email that tells someone their application was accepted. The Setup Assistant links the Game Masters' one when setup is done. Help links both.\n\n### Wiki\n\n- A page only opens for editing for people who can read it. The same goes for its preview, its earlier versions and its other tools, for hidden pages and for pages that only Game Masters can see.\n\n### Updates\n\n- \"Check now\" works on the first click. If an automatic check is already running, it waits for that one to finish and then looks for updates itself.",
+   "commit": "ca07c22c2e87e32754aebdecd67ffbd8b13e481d",
+   "published_at": "2026-12-31T02:28:20Z",
+   "notes": "### Form designer\n\n- Design the character bio, the join form and the boxes of your own post types by dragging. Open it from Admin > Character profile form, or from \"Design its boxes\" beside a post type in Admin > Post types. The form is shown as people see it: drag a box where you want it, click its name to rename it, and set its help line, choices and who can read the answer beside it. Arrow buttons and the keyboard do the same as dragging.\n- Your work is kept as a draft while you design, and \"Save draft\" saves it at once. Come back later, on any device, and carry on. Nothing changes for your crew until you publish. Undo steps back, and \"Discard draft\" returns to the live form.\n- If another Game Master changes the same form, you are told before anything of theirs is replaced.\n- Once you publish the bio or the join form, the join form, the writers' character forms and Manage characters all follow your order, names and hidden boxes. Until then they stay as they are. Answers people already gave are kept when a box is moved, hidden or removed.\n- \"Phone view\" shows the form at phone width.\n\n### Themes and Theme Studio\n\n- Click any part of the preview to change its colour: the header, menu, panels, buttons, footer and more. The tools are in six tabs, with the rest under \"More settings\", and your own themes come first on the start page.\n- Save is quick. A theme your crew already uses stays as it is until you press Publish, so you can save as often as you like while you work.\n- The readability check is a helper. It runs after you publish, or when you press \"Check readability\", and leaves a note that says which text is hard to read, with a \"Show\" button for each. It never stops a theme from being saved, published, used, exported or installed. The note shows on the theme's card, in Theme Studio and on the export page. \"Show me\" opens the list at once.\n- \"Fix it for me\" makes hard-to-read text a little lighter or darker, as close to your colours as it can, and checks the pages again. Nothing is saved until you press Save, and Undo puts your colours back.\n- Every theme of your own has \"Edit\" and \"Export to share\" on its card, whichever editor made it.\n- \"Import a theme\" takes the .zip that \"Export to share\" makes, as well as a .json file. At the site's theme limit it can still update a theme you have.\n\n### My drafts\n\n- Pages added by a wiki pack are not listed as your drafts. One joins the list when somebody edits and saves it. They are all still in the wiki's own list of drafts.",
    "zip": {
-    "name": "spectre-1.1.33.zip",
-    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.33/spectre-1.1.33.zip",
-    "sha256": "db4c7190462f70db5b74d346220a349fa8a140d63b11860cfdbc2022f509d826",
-    "bytes": 34074189,
+    "name": "spectre-1.1.34.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.34/spectre-1.1.34.zip",
+    "sha256": "b5f4b504070452d267a463b8a2b3dbcd49321857bd5b52aa9632a4dff9bf3052",
+    "bytes": 34103589,
     "mirrors": [
-     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.33.zip"
+     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.34.zip"
     ]
    },
-   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.33-release-notes.md",
-   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.33-install.html",
-   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.33/",
+   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.34-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.34-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.34/",
    "compat": {
     "comms_link": [
      1
