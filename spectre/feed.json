@@ -1,31 +1,31 @@
 {
  "format": 1,
- "serial": 39,
- "expires": "2027-01-30T02:28:20Z",
+ "serial": 40,
+ "expires": "2027-01-30T06:25:12Z",
  "product": "spectre",
  "channel": "stable",
- "generated_at": "2026-12-31T02:28:20Z",
- "latest": "1.1.34",
+ "generated_at": "2026-12-31T06:25:12Z",
+ "latest": "1.1.35",
  "releases": [
   {
-   "version": "1.1.34",
-   "name": "Spectre 1.1.34",
+   "version": "1.1.35",
+   "name": "Spectre 1.1.35",
    "test": false,
-   "commit": "ca07c22c2e87e32754aebdecd67ffbd8b13e481d",
-   "published_at": "2026-12-31T02:28:20Z",
-   "notes": "### Form designer\n\n- Design the character bio, the join form and the boxes of your own post types by dragging. Open it from Admin > Character profile form, or from \"Design its boxes\" beside a post type in Admin > Post types. The form is shown as people see it: drag a box where you want it, click its name to rename it, and set its help line, choices and who can read the answer beside it. Arrow buttons and the keyboard do the same as dragging.\n- Your work is kept as a draft while you design, and \"Save draft\" saves it at once. Come back later, on any device, and carry on. Nothing changes for your crew until you publish. Undo steps back, and \"Discard draft\" returns to the live form.\n- If another Game Master changes the same form, you are told before anything of theirs is replaced.\n- Once you publish the bio or the join form, the join form, the writers' character forms and Manage characters all follow your order, names and hidden boxes. Until then they stay as they are. Answers people already gave are kept when a box is moved, hidden or removed.\n- \"Phone view\" shows the form at phone width.\n\n### Themes and Theme Studio\n\n- Click any part of the preview to change its colour: the header, menu, panels, buttons, footer and more. The tools are in six tabs, with the rest under \"More settings\", and your own themes come first on the start page.\n- Save is quick. A theme your crew already uses stays as it is until you press Publish, so you can save as often as you like while you work.\n- The readability check is a helper. It runs after you publish, or when you press \"Check readability\", and leaves a note that says which text is hard to read, with a \"Show\" button for each. It never stops a theme from being saved, published, used, exported or installed. The note shows on the theme's card, in Theme Studio and on the export page. \"Show me\" opens the list at once.\n- \"Fix it for me\" makes hard-to-read text a little lighter or darker, as close to your colours as it can, and checks the pages again. Nothing is saved until you press Save, and Undo puts your colours back.\n- Every theme of your own has \"Edit\" and \"Export to share\" on its card, whichever editor made it.\n- \"Import a theme\" takes the .zip that \"Export to share\" makes, as well as a .json file. At the site's theme limit it can still update a theme you have.\n\n### My drafts\n\n- Pages added by a wiki pack are not listed as your drafts. One joins the list when somebody edits and saves it. They are all still in the wiki's own list of drafts.",
+   "commit": "9559e488e09830441a1bd0cbb4c455289729d11a",
+   "published_at": "2026-12-31T06:25:12Z",
+   "notes": "### Story hiatus\n\n- \"Story on hiatus\" is a break, not a lock. Everyone can keep writing in every episode they could before, current ones included.\n- While the sim is on hiatus, the activity rule is paused: nobody shows as behind, and each member's Dashboard says so. When the hiatus ends, nobody is counted short for the time it covered.\n\n### Moving between pages\n\n- Pages no longer jump back to the top. Once you have scrolled past the banner, the next page opens at its content, and saving a page keeps you where you were.\n- The front page still opens at its top, and Back and Reload work as before.\n\n### Main menu\n\n- In the LCARS theme, the small arrows in the top menu no longer cover the words on laptop screens.",
    "zip": {
-    "name": "spectre-1.1.34.zip",
-    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.34/spectre-1.1.34.zip",
-    "sha256": "b5f4b504070452d267a463b8a2b3dbcd49321857bd5b52aa9632a4dff9bf3052",
-    "bytes": 34103589,
+    "name": "spectre-1.1.35.zip",
+    "url": "https://github.com/rodiniumrpg/releases/releases/download/spectre-1.1.35/spectre-1.1.35.zip",
+    "sha256": "fb02478489fb3ef90cfc7f54b9ae88b6cfda4ece591d78eef832beafd3dbe2ad",
+    "bytes": 34106186,
     "mirrors": [
-     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.34.zip"
+     "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.35.zip"
     ]
    },
-   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.34-release-notes.md",
-   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.34-install.html",
-   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.34/",
+   "notes_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.35-release-notes.md",
+   "guide_url": "https://rodiniumrpg.com/downloads/spectre/spectre-1.1.35-install.html",
+   "notes_page": "https://rodiniumrpg.com/releases/spectre/1.1.35/",
    "compat": {
     "comms_link": [
      1
